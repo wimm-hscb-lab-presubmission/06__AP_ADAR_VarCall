@@ -1,0 +1,35 @@
+Using GATK jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar defined in environment variable GATK_LOCAL_JAR
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar HaplotypeCaller -R /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/01__Reference_Genome/Gencode.v47.GRCh38.primary_assembly.U2AF1_masking.genome.fa -I /project/meadlab/shared/02__Projects/03__JMML_cDC/Results/10x/Demultiplexing/Reference_BulkRNASeq/Bulk_Run_20210618/01_Variant_calling_pre_processing/ID20_CD34pos.Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam -O /project/meadlab/shared/02__Projects/03__JMML_cDC/Results/10x/Demultiplexing/Reference_BulkRNASeq/Bulk_Run_20210618/02_Variant_calling/ID20_CD34pos.g.vcf.gz -ERC GVCF --max-reads-per-alignment-start 0 --disable-read-filter NotDuplicateReadFilter -G StandardAnnotation -G AS_StandardAnnotation -G StandardHCAnnotation
+14:05:10.600 WARN  GATKAnnotationPluginDescriptor - Redundant enabled annotation group (StandardAnnotation) is enabled for this tool by default
+14:05:10.605 WARN  GATKAnnotationPluginDescriptor - Redundant enabled annotation group (StandardHCAnnotation) is enabled for this tool by default
+14:05:10.926 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/ceph/package/u22/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+14:05:11.005 INFO  HaplotypeCaller - ------------------------------------------------------------
+14:05:11.009 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.4.0.0
+14:05:11.009 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+14:05:11.009 INFO  HaplotypeCaller - Executing as kgurashi@imm-wn7 on Linux v5.15.0-130-generic amd64
+14:05:11.009 INFO  HaplotypeCaller - Java runtime: Java HotSpot(TM) 64-Bit Server VM v21.0.2+13-LTS-58
+14:05:11.010 INFO  HaplotypeCaller - Start Date/Time: 6 March 2025, 14:05:10 GMT
+14:05:11.010 INFO  HaplotypeCaller - ------------------------------------------------------------
+14:05:11.010 INFO  HaplotypeCaller - ------------------------------------------------------------
+14:05:11.011 INFO  HaplotypeCaller - HTSJDK Version: 3.0.5
+14:05:11.012 INFO  HaplotypeCaller - Picard Version: 3.0.0
+14:05:11.012 INFO  HaplotypeCaller - Built for Spark Version: 3.3.1
+14:05:11.012 INFO  HaplotypeCaller - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+14:05:11.012 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+14:05:11.013 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+14:05:11.013 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+14:05:11.013 INFO  HaplotypeCaller - Deflater: IntelDeflater
+14:05:11.013 INFO  HaplotypeCaller - Inflater: IntelInflater
+14:05:11.013 INFO  HaplotypeCaller - GCS max retries/reopens: 20
+14:05:11.014 INFO  HaplotypeCaller - Requester pays: disabled
+14:05:11.014 INFO  HaplotypeCaller - Initializing engine
+14:05:11.078 INFO  HaplotypeCaller - Shutting down engine
+[6 March 2025, 14:05:11 GMT] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.01 minutes.
+Runtime.totalMemory()=234881024
+***********************************************************************
+
+A USER ERROR has occurred: Couldn't read file. Error was: /project/meadlab/shared/02__Projects/03__JMML_cDC/Results/10x/Demultiplexing/Reference_BulkRNASeq/Bulk_Run_20210618/01_Variant_calling_pre_processing/ID20_CD34pos.Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam with exception: Cannot read non-existent file: file:///project/meadlab/shared/02__Projects/03__JMML_cDC/Results/10x/Demultiplexing/Reference_BulkRNASeq/Bulk_Run_20210618/01_Variant_calling_pre_processing/ID20_CD34pos.Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam
+
+***********************************************************************
+Set the system property GATK_STACKTRACE_ON_USER_EXCEPTION (--java-options '-DGATK_STACKTRACE_ON_USER_EXCEPTION=true') to print the stack trace.

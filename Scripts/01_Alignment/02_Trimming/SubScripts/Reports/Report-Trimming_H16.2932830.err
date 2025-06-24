@@ -1,0 +1,529 @@
+Path to Cutadapt set as: 'cutadapt' (default)
+Cutadapt seems to be working fine (tested command 'cutadapt --version')
+Cutadapt version: 4.4
+Cutadapt seems to be using Python 3! Proceeding with multi-core enabled Cutadapt using 2 cores
+Parallel gzip (pigz) detected. Proceeding with multicore (de)compression using 2 cores
+
+Proceeding with 'pigz -p 2' for decompression
+To decrease CPU usage of decompression, please install 'igzip' and run again
+
+No quality encoding type selected. Assuming that the data provided uses Sanger encoded Phred scores (default)
+
+Output will be written into the directory: /ceph/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed/
+
+
+AUTO-DETECTING ADAPTER TYPE
+===========================
+Attempting to auto-detect adapter type from the first 1 million sequences of the first file (>> H16_R1_001.fastq.gz <<)
+
+Found perfect matches for the following adapter sequences:
+Adapter type	Count	Sequence	Sequences analysed	Percentage
+Illumina	108511	AGATCGGAAGAGC	1000000	10.85
+smallRNA	24	TGGAATTCTCGG	1000000	0.00
+Nextera	23	CTGTCTCTTATA	1000000	0.00
+Using Illumina adapter for trimming (count: 108511). Second best hit was smallRNA (count: 24)
+
+Writing report to '/ceph/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed/H16_R1_001.fastq.gz_trimming_report.txt'
+
+SUMMARISING RUN PARAMETERS
+==========================
+Input filename: H16_R1_001.fastq.gz
+Trimming mode: paired-end
+Trim Galore version: 0.6.10
+Cutadapt version: 4.4
+Python version: 3.11.3
+Number of cores used for trimming: 2
+Quality Phred score cutoff: 20
+Quality encoding type selected: ASCII+33
+Adapter sequence: 'AGATCGGAAGAGC' (Illumina TruSeq, Sanger iPCR; auto-detected)
+Maximum trimming error rate: 0.1 (default)
+Minimum required adapter overlap (stringency): 1 bp
+Minimum required sequence length for both reads before a sequence pair gets removed: 20 bp
+Output file(s) will be GZIP compressed
+
+Cutadapt seems to be fairly up-to-date (version 4.4). Setting -j 2
+Writing final adapter and quality trimmed output to H16_R1_001_trimmed.fq.gz
+
+
+  >>> Now performing quality (cutoff '-q 20') and adapter trimming in a single pass for the adapter sequence: 'AGATCGGAAGAGC' from file H16_R1_001.fastq.gz <<< 
+10000000 sequences processed
+20000000 sequences processed
+30000000 sequences processed
+40000000 sequences processed
+This is cutadapt 4.4 with Python 3.11.3
+Command line parameters: -j 2 -e 0.1 -q 20 -O 1 -a AGATCGGAAGAGC H16_R1_001.fastq.gz
+Processing single-end reads on 2 cores ...
+Finished in 500.106 s (11.290 µs/read; 5.31 M reads/minute).
+
+=== Summary ===
+
+Total reads processed:              44,297,624
+Reads with adapters:                18,222,125 (41.1%)
+Reads written (passing filters):    44,297,624 (100.0%)
+
+Total basepairs processed: 6,644,643,600 bp
+Quality-trimmed:              19,568,824 bp (0.3%)
+Total written (filtered):  6,440,989,843 bp (96.9%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGC; Type: regular 3'; Length: 13; Trimmed: 18222125 times
+
+Minimum overlap: 1
+No. of allowed errors:
+1-9 bp: 0; 10-13 bp: 1
+
+Bases preceding removed adapters:
+  A: 24.1%
+  C: 34.2%
+  G: 23.7%
+  T: 17.3%
+  none/other: 0.6%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+1	8639710	11074406.0	0	8639710
+2	2784263	2768601.5	0	2784263
+3	815682	692150.4	0	815682
+4	296584	173037.6	0	296584
+5	184464	43259.4	0	184464
+6	155205	10814.8	0	155205
+7	153986	2703.7	0	153986
+8	151695	675.9	0	151695
+9	153958	169.0	0	153189 769
+10	154682	42.2	1	149795 4887
+11	152463	10.6	1	147439 5024
+12	148434	2.6	1	143605 4829
+13	145732	0.7	1	140385 5347
+14	140416	0.7	1	135600 4816
+15	141087	0.7	1	135921 5166
+16	138695	0.7	1	133874 4821
+17	138002	0.7	1	133000 5002
+18	136390	0.7	1	132177 4213
+19	138378	0.7	1	133784 4594
+20	137008	0.7	1	132138 4870
+21	137474	0.7	1	132622 4852
+22	133057	0.7	1	128843 4214
+23	127422	0.7	1	123618 3804
+24	121143	0.7	1	117712 3431
+25	118713	0.7	1	115097 3616
+26	116081	0.7	1	112511 3570
+27	113992	0.7	1	110371 3621
+28	113973	0.7	1	110172 3801
+29	110942	0.7	1	107585 3357
+30	109620	0.7	1	106572 3048
+31	109150	0.7	1	105875 3275
+32	108494	0.7	1	104976 3518
+33	99652	0.7	1	96774 2878
+34	96274	0.7	1	93447 2827
+35	91295	0.7	1	88623 2672
+36	86542	0.7	1	83890 2652
+37	86186	0.7	1	83154 3032
+38	86428	0.7	1	83994 2434
+39	70575	0.7	1	68522 2053
+40	76214	0.7	1	74153 2061
+41	75634	0.7	1	73303 2331
+42	76124	0.7	1	73482 2642
+43	69562	0.7	1	67187 2375
+44	101368	0.7	1	98267 3101
+45	51510	0.7	1	49884 1626
+46	63568	0.7	1	62248 1320
+47	20730	0.7	1	19465 1265
+48	73999	0.7	1	72224 1775
+49	36752	0.7	1	35421 1331
+50	59830	0.7	1	58383 1447
+51	44274	0.7	1	42581 1693
+52	112302	0.7	1	110306 1996
+53	88811	0.7	1	87663 1148
+54	15044	0.7	1	14442 602
+55	30338	0.7	1	29682 656
+56	35302	0.7	1	34807 495
+57	11644	0.7	1	11403 241
+58	4544	0.7	1	4379 165
+59	5162	0.7	1	5004 158
+60	2206	0.7	1	2072 134
+61	3364	0.7	1	3220 144
+62	1311	0.7	1	1216 95
+63	1040	0.7	1	928 112
+64	1750	0.7	1	1631 119
+65	4778	0.7	1	4669 109
+66	1407	0.7	1	1311 96
+67	1968	0.7	1	1860 108
+68	2300	0.7	1	2218 82
+69	1595	0.7	1	1514 81
+70	1175	0.7	1	1117 58
+71	1263	0.7	1	1191 72
+72	1557	0.7	1	1483 74
+73	2731	0.7	1	2608 123
+74	3665	0.7	1	3548 117
+75	3922	0.7	1	3814 108
+76	3667	0.7	1	3574 93
+77	3191	0.7	1	3109 82
+78	2819	0.7	1	2758 61
+79	2535	0.7	1	2457 78
+80	2157	0.7	1	2080 77
+81	1945	0.7	1	1883 62
+82	1737	0.7	1	1695 42
+83	1631	0.7	1	1576 55
+84	1626	0.7	1	1543 83
+85	1437	0.7	1	1361 76
+86	1296	0.7	1	1241 55
+87	1232	0.7	1	1182 50
+88	997	0.7	1	963 34
+89	953	0.7	1	920 33
+90	824	0.7	1	786 38
+91	723	0.7	1	687 36
+92	684	0.7	1	641 43
+93	570	0.7	1	520 50
+94	534	0.7	1	500 34
+95	517	0.7	1	483 34
+96	481	0.7	1	439 42
+97	500	0.7	1	447 53
+98	437	0.7	1	405 32
+99	405	0.7	1	382 23
+100	372	0.7	1	338 34
+101	364	0.7	1	337 27
+102	332	0.7	1	286 46
+103	281	0.7	1	244 37
+104	255	0.7	1	232 23
+105	253	0.7	1	231 22
+106	282	0.7	1	253 29
+107	261	0.7	1	233 28
+108	246	0.7	1	215 31
+109	284	0.7	1	243 41
+110	245	0.7	1	213 32
+111	219	0.7	1	186 33
+112	192	0.7	1	170 22
+113	202	0.7	1	182 20
+114	226	0.7	1	200 26
+115	231	0.7	1	205 26
+116	246	0.7	1	206 40
+117	209	0.7	1	187 22
+118	200	0.7	1	182 18
+119	251	0.7	1	225 26
+120	269	0.7	1	212 57
+121	285	0.7	1	251 34
+122	277	0.7	1	242 35
+123	261	0.7	1	231 30
+124	275	0.7	1	244 31
+125	308	0.7	1	278 30
+126	307	0.7	1	287 20
+127	336	0.7	1	305 31
+128	450	0.7	1	392 58
+129	399	0.7	1	356 43
+130	494	0.7	1	440 54
+131	502	0.7	1	468 34
+132	592	0.7	1	544 48
+133	712	0.7	1	658 54
+134	1036	0.7	1	992 44
+135	945	0.7	1	891 54
+136	1046	0.7	1	995 51
+137	1185	0.7	1	1120 65
+138	1246	0.7	1	1184 62
+139	1397	0.7	1	1347 50
+140	1719	0.7	1	1656 63
+141	2365	0.7	1	2289 76
+142	1658	0.7	1	1594 64
+143	2147	0.7	1	2055 92
+144	2441	0.7	1	2325 116
+145	2866	0.7	1	2739 127
+146	4063	0.7	1	3908 155
+147	4495	0.7	1	4281 214
+148	1488	0.7	1	1328 160
+149	1933	0.7	1	141 1792
+150	113988	0.7	1	1334 112654
+
+RUN STATISTICS FOR INPUT FILE: H16_R1_001.fastq.gz
+=============================================
+44297624 sequences processed in total
+The length threshold of paired-end sequences gets evaluated later on (in the validation step)
+
+Writing report to '/ceph/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed/H16_R2_001.fastq.gz_trimming_report.txt'
+
+SUMMARISING RUN PARAMETERS
+==========================
+Input filename: H16_R2_001.fastq.gz
+Trimming mode: paired-end
+Trim Galore version: 0.6.10
+Cutadapt version: 4.4
+Python version: 3.11.3
+Number of cores used for trimming: 2
+Quality Phred score cutoff: 20
+Quality encoding type selected: ASCII+33
+Adapter sequence: 'AGATCGGAAGAGC' (Illumina TruSeq, Sanger iPCR; auto-detected)
+Maximum trimming error rate: 0.1 (default)
+Minimum required adapter overlap (stringency): 1 bp
+Minimum required sequence length for both reads before a sequence pair gets removed: 20 bp
+Output file(s) will be GZIP compressed
+
+Cutadapt seems to be fairly up-to-date (version 4.4). Setting -j -j 2
+Writing final adapter and quality trimmed output to H16_R2_001_trimmed.fq.gz
+
+
+  >>> Now performing quality (cutoff '-q 20') and adapter trimming in a single pass for the adapter sequence: 'AGATCGGAAGAGC' from file H16_R2_001.fastq.gz <<< 
+10000000 sequences processed
+20000000 sequences processed
+30000000 sequences processed
+40000000 sequences processed
+This is cutadapt 4.4 with Python 3.11.3
+Command line parameters: -j 2 -e 0.1 -q 20 -O 1 -a AGATCGGAAGAGC H16_R2_001.fastq.gz
+Processing single-end reads on 2 cores ...
+Finished in 495.363 s (11.183 µs/read; 5.37 M reads/minute).
+
+=== Summary ===
+
+Total reads processed:              44,297,624
+Reads with adapters:                19,291,662 (43.6%)
+Reads written (passing filters):    44,297,624 (100.0%)
+
+Total basepairs processed: 6,644,643,600 bp
+Quality-trimmed:              29,461,179 bp (0.4%)
+Total written (filtered):  6,446,968,415 bp (97.0%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGC; Type: regular 3'; Length: 13; Trimmed: 19291662 times
+
+Minimum overlap: 1
+No. of allowed errors:
+1-9 bp: 0; 10-13 bp: 1
+
+Bases preceding removed adapters:
+  A: 27.5%
+  C: 32.3%
+  G: 27.0%
+  T: 13.0%
+  none/other: 0.1%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+1	9314665	11074406.0	0	9314665
+2	2980855	2768601.5	0	2980855
+3	1065404	692150.4	0	1065404
+4	346469	173037.6	0	346469
+5	192469	43259.4	0	192469
+6	157921	10814.8	0	157921
+7	155453	2703.7	0	155453
+8	152421	675.9	0	152421
+9	154264	169.0	0	152806 1458
+10	157021	42.2	1	150959 6062
+11	153552	10.6	1	147635 5917
+12	152505	2.6	1	146946 5559
+13	141765	0.7	1	136447 5318
+14	142925	0.7	1	136820 6105
+15	143427	0.7	1	137580 5847
+16	135053	0.7	1	129642 5411
+17	140914	0.7	1	135243 5671
+18	139208	0.7	1	133351 5857
+19	229660	0.7	1	220981 8679
+20	127757	0.7	1	123239 4518
+21	76831	0.7	1	73637 3194
+22	116552	0.7	1	112400 4152
+23	127880	0.7	1	123002 4878
+24	163583	0.7	1	157616 5967
+25	85635	0.7	1	82300 3335
+26	118118	0.7	1	113756 4362
+27	184602	0.7	1	179263 5339
+28	78666	0.7	1	75493 3173
+29	128281	0.7	1	124644 3637
+30	107715	0.7	1	104375 3340
+31	97907	0.7	1	95226 2681
+32	96245	0.7	1	93407 2838
+33	120108	0.7	1	117260 2848
+34	69579	0.7	1	67462 2117
+35	87784	0.7	1	84887 2897
+36	165430	0.7	1	161392 4038
+37	110637	0.7	1	108181 2456
+38	48387	0.7	1	46293 2094
+39	82801	0.7	1	80619 2182
+40	42719	0.7	1	40863 1856
+41	132531	0.7	1	129794 2737
+42	19424	0.7	1	18030 1394
+43	68152	0.7	1	66372 1780
+44	40602	0.7	1	38979 1623
+45	105186	0.7	1	102918 2268
+46	24134	0.7	1	22956 1178
+47	35502	0.7	1	34343 1159
+48	52871	0.7	1	51607 1264
+49	31904	0.7	1	30812 1092
+50	34594	0.7	1	33558 1036
+51	34767	0.7	1	33635 1132
+52	47936	0.7	1	46901 1035
+53	14607	0.7	1	13925 682
+54	31866	0.7	1	31048 818
+55	32140	0.7	1	31317 823
+56	18531	0.7	1	17884 647
+57	29158	0.7	1	28375 783
+58	32145	0.7	1	31450 695
+59	11739	0.7	1	11237 502
+60	13615	0.7	1	13204 411
+61	9837	0.7	1	9424 413
+62	19622	0.7	1	19144 478
+63	7212	0.7	1	6874 338
+64	14166	0.7	1	13794 372
+65	5942	0.7	1	5659 283
+66	7519	0.7	1	7245 274
+67	10376	0.7	1	10100 276
+68	4689	0.7	1	4457 232
+69	3083	0.7	1	2906 177
+70	8745	0.7	1	8525 220
+71	1712	0.7	1	1582 130
+72	4708	0.7	1	4549 159
+73	5594	0.7	1	5412 182
+74	6270	0.7	1	6079 191
+75	5051	0.7	1	4916 135
+76	833	0.7	1	728 105
+77	1460	0.7	1	1334 126
+78	2221	0.7	1	2107 114
+79	2376	0.7	1	2275 101
+80	2107	0.7	1	2003 104
+81	1948	0.7	1	1869 79
+82	1811	0.7	1	1722 89
+83	1680	0.7	1	1576 104
+84	1644	0.7	1	1541 103
+85	1495	0.7	1	1403 92
+86	1362	0.7	1	1253 109
+87	1285	0.7	1	1193 92
+88	1069	0.7	1	991 78
+89	988	0.7	1	915 73
+90	887	0.7	1	800 87
+91	800	0.7	1	723 77
+92	719	0.7	1	643 76
+93	636	0.7	1	543 93
+94	597	0.7	1	514 83
+95	568	0.7	1	487 81
+96	501	0.7	1	459 42
+97	522	0.7	1	460 62
+98	479	0.7	1	409 70
+99	470	0.7	1	408 62
+100	425	0.7	1	355 70
+101	419	0.7	1	352 67
+102	378	0.7	1	305 73
+103	332	0.7	1	255 77
+104	344	0.7	1	262 82
+105	293	0.7	1	241 52
+106	328	0.7	1	277 51
+107	307	0.7	1	251 56
+108	299	0.7	1	228 71
+109	314	0.7	1	258 56
+110	282	0.7	1	222 60
+111	241	0.7	1	199 42
+112	245	0.7	1	188 57
+113	231	0.7	1	185 46
+114	274	0.7	1	202 72
+115	265	0.7	1	223 42
+116	267	0.7	1	223 44
+117	233	0.7	1	198 35
+118	250	0.7	1	177 73
+119	281	0.7	1	228 53
+120	266	0.7	1	218 48
+121	300	0.7	1	233 67
+122	318	0.7	1	249 69
+123	331	0.7	1	255 76
+124	274	0.7	1	238 36
+125	332	0.7	1	270 62
+126	333	0.7	1	279 54
+127	362	0.7	1	307 55
+128	457	0.7	1	391 66
+129	421	0.7	1	357 64
+130	516	0.7	1	439 77
+131	518	0.7	1	467 51
+132	596	0.7	1	540 56
+133	700	0.7	1	638 62
+134	1075	0.7	1	1009 66
+135	980	0.7	1	887 93
+136	1082	0.7	1	1009 73
+137	1197	0.7	1	1117 80
+138	1287	0.7	1	1211 76
+139	1422	0.7	1	1356 66
+140	1708	0.7	1	1650 58
+141	2399	0.7	1	2287 112
+142	1675	0.7	1	1593 82
+143	2141	0.7	1	2061 80
+144	2433	0.7	1	2379 54
+145	2876	0.7	1	2766 110
+146	4014	0.7	1	3894 120
+147	4446	0.7	1	4285 161
+148	1392	0.7	1	1313 79
+149	235	0.7	1	145 90
+150	2012	0.7	1	1341 671
+
+RUN STATISTICS FOR INPUT FILE: H16_R2_001.fastq.gz
+=============================================
+44297624 sequences processed in total
+The length threshold of paired-end sequences gets evaluated later on (in the validation step)
+
+Validate paired-end files H16_R1_001_trimmed.fq.gz and H16_R2_001_trimmed.fq.gz
+file_1: H16_R1_001_trimmed.fq.gz, file_2: H16_R2_001_trimmed.fq.gz
+
+
+>>>>> Now validing the length of the 2 paired-end infiles: H16_R1_001_trimmed.fq.gz and H16_R2_001_trimmed.fq.gz <<<<<
+Writing validated paired-end Read 1 reads to H16_R1_001_val_1.fq.gz
+Writing validated paired-end Read 2 reads to H16_R2_001_val_2.fq.gz
+
+Total number of sequences analysed: 44297624
+
+Number of sequence pairs removed because at least one read was shorter than the length cutoff (20 bp): 166300 (0.38%)
+
+Deleting both intermediate output files H16_R1_001_trimmed.fq.gz and H16_R2_001_trimmed.fq.gz
+
+====================================================================================================
+
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed/H16_R1_001.fastq.gz_trimming_report.txt
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Started analysis of H16_R1_001_val_1.fq.gz
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed/H16_R2_001.fastq.gz_trimming_report.txt
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Started analysis of H16_R2_001_val_2.fq.gz
+Approx 5% complete for H16_R1_001_val_1.fq.gz
+Approx 5% complete for H16_R2_001_val_2.fq.gz
+Approx 10% complete for H16_R1_001_val_1.fq.gz
+Approx 10% complete for H16_R2_001_val_2.fq.gz
+Approx 15% complete for H16_R1_001_val_1.fq.gz
+Approx 15% complete for H16_R2_001_val_2.fq.gz
+Approx 20% complete for H16_R2_001_val_2.fq.gz
+Approx 20% complete for H16_R1_001_val_1.fq.gz
+Approx 25% complete for H16_R2_001_val_2.fq.gz
+Approx 25% complete for H16_R1_001_val_1.fq.gz
+Approx 30% complete for H16_R1_001_val_1.fq.gz
+Approx 30% complete for H16_R2_001_val_2.fq.gz
+Approx 35% complete for H16_R1_001_val_1.fq.gz
+Approx 35% complete for H16_R2_001_val_2.fq.gz
+Approx 40% complete for H16_R1_001_val_1.fq.gz
+Approx 40% complete for H16_R2_001_val_2.fq.gz
+Approx 45% complete for H16_R1_001_val_1.fq.gz
+Approx 45% complete for H16_R2_001_val_2.fq.gz
+Approx 50% complete for H16_R1_001_val_1.fq.gz
+Approx 50% complete for H16_R2_001_val_2.fq.gz
+Approx 55% complete for H16_R1_001_val_1.fq.gz
+Approx 55% complete for H16_R2_001_val_2.fq.gz
+Approx 60% complete for H16_R1_001_val_1.fq.gz
+Approx 60% complete for H16_R2_001_val_2.fq.gz
+Approx 65% complete for H16_R1_001_val_1.fq.gz
+Approx 65% complete for H16_R2_001_val_2.fq.gz
+Approx 70% complete for H16_R1_001_val_1.fq.gz
+Approx 70% complete for H16_R2_001_val_2.fq.gz
+Approx 75% complete for H16_R1_001_val_1.fq.gz
+Approx 75% complete for H16_R2_001_val_2.fq.gz
+Approx 80% complete for H16_R1_001_val_1.fq.gz
+Approx 80% complete for H16_R2_001_val_2.fq.gz
+Approx 85% complete for H16_R1_001_val_1.fq.gz
+Approx 85% complete for H16_R2_001_val_2.fq.gz
+Approx 90% complete for H16_R1_001_val_1.fq.gz
+Approx 90% complete for H16_R2_001_val_2.fq.gz
+Approx 95% complete for H16_R1_001_val_1.fq.gz
+Approx 95% complete for H16_R2_001_val_2.fq.gz

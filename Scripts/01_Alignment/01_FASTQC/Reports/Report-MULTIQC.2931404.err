@@ -1,0 +1,11 @@
+
+  /// MultiQC 🔍 | v1.14
+
+|           multiqc | MultiQC Version v1.27.1 now available!
+|           multiqc | Search path : /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/QC
+|         searching | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100% 36/36  
+|            fastqc | Found 18 reports
+|           multiqc | Compressing plot data
+|           multiqc | Report      : ../../../../../../../../../project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/QC/multiqc_report.html
+|           multiqc | Data        : ../../../../../../../../../project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/QC/multiqc_data
+|           multiqc | MultiQC complete

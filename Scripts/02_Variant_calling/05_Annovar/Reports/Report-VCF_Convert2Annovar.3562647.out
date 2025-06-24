@@ -1,0 +1,191 @@
+Loading annovar/20230914
+  Loading requirement: perl/5.36.1
+Usage:
+     convert2annovar.pl [arguments] <variantfile>
+
+     Optional arguments:
+            -h, --help                      print help message
+            -m, --man                       print complete documentation
+            -v, --verbose                   use verbose output
+                --format <string>           input format (default: pileup)
+                --includeinfo               include supporting information in output
+                --outfile <file>            output file name (default: STDOUT)
+                --snpqual <float>           quality score threshold in pileup file (default: 20)
+                --snppvalue <float>         SNP P-value threshold in GFF3-SOLiD file (default: 1)
+                --coverage <int>            read coverage threshold in pileup file (default: 0)
+                --maxcoverage <int>         maximum coverage threshold (default: none)
+                --chr <string>              specify the chromosome (for CASAVA format)
+                --chrmt <string>            chr identifier for mitochondria (default: M)
+                --fraction <float>          minimum allelic fraction to claim a mutation (for pileup format)
+                --altcov <int>              alternative allele coverage threshold (for pileup format)
+                --allelicfrac               print out allelic fraction rather than het/hom status (for pileup format)
+                --species <string>          if human, convert chr23/24/25 to X/Y/M (for gff3-solid format)
+                --filter <string>           output variants with this filter (case insensitive, for vcf4 format)
+                --confraction <float>       minimal fraction for two indel calls as a 0-1 value (for vcf4old format)
+                --allallele                 print all alleles rather than first one (for vcf4old format)
+                --withzyg                   print zygosity/coverage/quality when -includeinfo is used (for vcf4 format)
+                --comment                   keep comment line in output (for vcf4 format)
+                --allsample                 process all samples in file with separate output files (for vcf4 format)
+                --genoqual <float>          genotype quality score threshold (for vcf4 format)
+                --varqual <float>           variant quality score threshold (for vcf4 format)
+                --dbsnpfile <file>          dbSNP file in UCSC format (for rsid format)
+                --withfreq                  for --allsample, print frequency information instead (for vcf4 format)
+                --withfilter                print filter information in output (for vcf4 format)
+                --seqdir <string>           directory with FASTA sequences (for region format)
+                --inssize <int>             insertion size (for region format)
+                --delsize <int>             deletion size (for region format)
+                --subsize <int>             substitution size (default: 1, for region format)
+                --genefile <file>           specify the gene file from UCSC (for transcript format)
+                --splicing_threshold <int>  the splicing threshold (for transcript format)
+                --context <int>             print context nucleotide for indels (for casava format)
+                --avsnpfile <file>          specify the avSNP file (for rsid format)
+                --keepindelref              keep Ref/Alt alleles for indels (for vcf4 format)
+
+     Function: convert variant call file generated from various software programs 
+     into ANNOVAR input format
+ 
+     Example: convert2annovar.pl -format pileup -outfile variant.query variant.pileup
+              convert2annovar.pl -format cg -outfile variant.query variant.cg
+              convert2annovar.pl -format cgmastervar variant.masterVar.txt
+              convert2annovar.pl -format gff3-solid -outfile variant.query variant.snp.gff
+              convert2annovar.pl -format soap variant.snp > variant.avinput
+              convert2annovar.pl -format maq variant.snp > variant.avinput
+              convert2annovar.pl -format casava -chr 1 variant.snp > variant.avinput
+              convert2annovar.pl -format vcf4 variantfile > variant.avinput
+              convert2annovar.pl -format vcf4 -filter pass variantfile -allsample -outfile variant
+              convert2annovar.pl -format vcf4old input.vcf > output.avinput
+              convert2annovar.pl -format rsid snplist.txt -dbsnpfile snp138.txt > output.avinput
+              convert2annovar.pl -format region -seqdir humandb/hg19_seq/ chr1:2000001-2000003 -inssize 1 -delsize 2
+              convert2annovar.pl -format transcript NM_022162 -gene humandb/hg19_refGene.txt -seqdir humandb/hg19_seq/
+
+     Version: $Date: 2019-10-24 00:05:27 -0400 (Thu, 24 Oct 2019) $
+
+CBB Profiling started Sun Jun 22 13:58:26 2025
+SLURM_JOB_ID		3562647
+REQ_CPU_CORES		4
+REQ_MEMORY_GB		10.000000
+Starting profiling...
+
+                                                                                
+                                                                                
+                                    CPU (cores)                                 
+    4 +---------------------------------------------------------------------+   
+      |                 +                +                 +                |   
+      |                                                                     |   
+  3.5 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+    3 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+  2.5 |-+                                                                 +-|   
+      |                                                                     |   
+    2 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+  1.5 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+    1 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+  0.5 |-+                                                                 +-|   
+      |                                                                     |   
+      |                 +                +                 +                |   
+    0 +---------------------------------------------------------------------+   
+     -1               -0.5               0                0.5               1   
+                                Job profiling step                              
+                                                                                
+
+                                                                                
+                                                                                
+                                   Memory (GB)                                  
+  10 +----------------------------------------------------------------------+   
+     |                 +                 +                +                 |   
+   9 |-+                                                                  +-|   
+     |                                                                      |   
+     |                                                                      |   
+   8 |-+                                                                  +-|   
+     |                                                                      |   
+   7 |-+                                                                  +-|   
+     |                                                                      |   
+   6 |-+                                                                  +-|   
+     |                                                                      |   
+   5 |-+                                                                  +-|   
+     |                                                                      |   
+     |                                                                      |   
+   4 |-+                                                                  +-|   
+     |                                                                      |   
+   3 |-+                                                                  +-|   
+     |                                                                      |   
+   2 |-+                                                                  +-|   
+     |                                                                      |   
+     |                                                                      |   
+   1 |-+                                                                  +-|   
+     |                 +                 +                +                 |   
+   0 +----------------------------------------------------------------------+   
+    -1               -0.5                0               0.5                1   
+                               Job profiling step                               
+                                                                                
+
+                                                                                
+                                                                                
+                                  Data read (GB)                                
+    1 +---------------------------------------------------------------------+   
+      |                 +                +                 +                |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+  0.5 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+    0 |-+                                #                                +-|   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+ -0.5 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                 +                +                 +                |   
+   -1 +---------------------------------------------------------------------+   
+     -1               -0.5               0                0.5               1   
+                                Job profiling step                              
+                                                                                
+
+                                                                                
+                                                                                
+                                   Data written (GB)                            
+    4e-06 +-----------------------------------------------------------------+   
+          |                +               #                +               |   
+          |                                                                 |   
+  3.5e-06 |-+                                                             +-|   
+          |                                                                 |   
+          |                                                                 |   
+    3e-06 |-+                                                             +-|   
+          |                                                                 |   
+          |                                                                 |   
+  2.5e-06 |-+                                                             +-|   
+          |                                                                 |   
+    2e-06 |-+                                                             +-|   
+          |                                                                 |   
+          |                                                                 |   
+  1.5e-06 |-+                                                             +-|   
+          |                                                                 |   
+          |                                                                 |   
+    1e-06 |-+                                                             +-|   
+          |                                                                 |   
+          |                                                                 |   
+    5e-07 |-+                                                             +-|   
+          |                                                                 |   
+          |                +               +                +               |   
+        0 +-----------------------------------------------------------------+   
+         -1              -0.5              0               0.5              1   
+                                  Job profiling step                            
+                                                                                

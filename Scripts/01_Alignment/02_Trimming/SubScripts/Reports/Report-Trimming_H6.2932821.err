@@ -1,0 +1,16 @@
+Path to Cutadapt set as: 'cutadapt' (default)
+Cutadapt seems to be working fine (tested command 'cutadapt --version')
+Cutadapt version: 4.4
+Cutadapt seems to be using Python 3! Proceeding with multi-core enabled Cutadapt using 2 cores
+Parallel gzip (pigz) detected. Proceeding with multicore (de)compression using 2 cores
+
+Proceeding with 'pigz -p 2' for decompression
+To decrease CPU usage of decompression, please install 'igzip' and run again
+
+No quality encoding type selected. Assuming that the data provided uses Sanger encoded Phred scores (default)
+
+Output will be written into the directory: /ceph/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed/
+pigz: skipping: H6_R1_001.fastq.gz does not exist
+Input file 'H6_R1_001.fastq.gz' seems to be completely empty. Consider respecifying!
+
+Skipping '/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed/H6*' which didn't exist, or couldn't be read

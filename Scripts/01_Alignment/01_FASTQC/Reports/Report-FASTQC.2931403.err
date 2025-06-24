@@ -1,0 +1,522 @@
+Started analysis of H10_R1_001.fastq.gz
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H10_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H10_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H11_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H11_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H12_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H12_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Started analysis of H10_R2_001.fastq.gz
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H16_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H16_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H17_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H17_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H18_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H18_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H4_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H4_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Started analysis of H11_R1_001.fastq.gz
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H5_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H5_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H6_R1_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Failed to process /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ/H6_R2_001.fastq.gz.md5
+uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start with '@'
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.readNext(FastQFile.java:158)
+	at uk.ac.babraham.FastQC.Sequence.FastQFile.<init>(FastQFile.java:89)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:106)
+	at uk.ac.babraham.FastQC.Sequence.SequenceFactory.getSequenceFile(SequenceFactory.java:62)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
+	at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
+	at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+Started analysis of H11_R2_001.fastq.gz
+Approx 5% complete for H11_R2_001.fastq.gz
+Approx 5% complete for H11_R1_001.fastq.gz
+Approx 5% complete for H10_R2_001.fastq.gz
+Approx 5% complete for H10_R1_001.fastq.gz
+Approx 10% complete for H11_R2_001.fastq.gz
+Approx 10% complete for H11_R1_001.fastq.gz
+Approx 10% complete for H10_R1_001.fastq.gz
+Approx 10% complete for H10_R2_001.fastq.gz
+Approx 15% complete for H11_R2_001.fastq.gz
+Approx 15% complete for H11_R1_001.fastq.gz
+Approx 15% complete for H10_R1_001.fastq.gz
+Approx 15% complete for H10_R2_001.fastq.gz
+Approx 20% complete for H11_R2_001.fastq.gz
+Approx 20% complete for H11_R1_001.fastq.gz
+Approx 20% complete for H10_R1_001.fastq.gz
+Approx 25% complete for H11_R2_001.fastq.gz
+Approx 20% complete for H10_R2_001.fastq.gz
+Approx 25% complete for H11_R1_001.fastq.gz
+Approx 25% complete for H10_R1_001.fastq.gz
+Approx 30% complete for H11_R2_001.fastq.gz
+Approx 25% complete for H10_R2_001.fastq.gz
+Approx 30% complete for H11_R1_001.fastq.gz
+Approx 30% complete for H10_R1_001.fastq.gz
+Approx 35% complete for H11_R2_001.fastq.gz
+Approx 35% complete for H11_R1_001.fastq.gz
+Approx 30% complete for H10_R2_001.fastq.gz
+Approx 35% complete for H10_R1_001.fastq.gz
+Approx 40% complete for H11_R2_001.fastq.gz
+Approx 40% complete for H11_R1_001.fastq.gz
+Approx 35% complete for H10_R2_001.fastq.gz
+Approx 45% complete for H11_R2_001.fastq.gz
+Approx 40% complete for H10_R1_001.fastq.gz
+Approx 45% complete for H11_R1_001.fastq.gz
+Approx 40% complete for H10_R2_001.fastq.gz
+Approx 50% complete for H11_R2_001.fastq.gz
+Approx 45% complete for H10_R1_001.fastq.gz
+Approx 50% complete for H11_R1_001.fastq.gz
+Approx 45% complete for H10_R2_001.fastq.gz
+Approx 55% complete for H11_R2_001.fastq.gz
+Approx 50% complete for H10_R1_001.fastq.gz
+Approx 55% complete for H11_R1_001.fastq.gz
+Approx 60% complete for H11_R2_001.fastq.gz
+Approx 50% complete for H10_R2_001.fastq.gz
+Approx 55% complete for H10_R1_001.fastq.gz
+Approx 60% complete for H11_R1_001.fastq.gz
+Approx 65% complete for H11_R2_001.fastq.gz
+Approx 55% complete for H10_R2_001.fastq.gz
+Approx 60% complete for H10_R1_001.fastq.gz
+Approx 65% complete for H11_R1_001.fastq.gz
+Approx 70% complete for H11_R2_001.fastq.gz
+Approx 60% complete for H10_R2_001.fastq.gz
+Approx 65% complete for H10_R1_001.fastq.gz
+Approx 70% complete for H11_R1_001.fastq.gz
+Approx 75% complete for H11_R2_001.fastq.gz
+Approx 75% complete for H11_R1_001.fastq.gz
+Approx 65% complete for H10_R2_001.fastq.gz
+Approx 70% complete for H10_R1_001.fastq.gz
+Approx 80% complete for H11_R2_001.fastq.gz
+Approx 80% complete for H11_R1_001.fastq.gz
+Approx 70% complete for H10_R2_001.fastq.gz
+Approx 75% complete for H10_R1_001.fastq.gz
+Approx 85% complete for H11_R2_001.fastq.gz
+Approx 85% complete for H11_R1_001.fastq.gz
+Approx 75% complete for H10_R2_001.fastq.gz
+Approx 80% complete for H10_R1_001.fastq.gz
+Approx 90% complete for H11_R2_001.fastq.gz
+Approx 90% complete for H11_R1_001.fastq.gz
+Approx 80% complete for H10_R2_001.fastq.gz
+Approx 95% complete for H11_R2_001.fastq.gz
+Approx 85% complete for H10_R1_001.fastq.gz
+Approx 95% complete for H11_R1_001.fastq.gz
+Approx 85% complete for H10_R2_001.fastq.gz
+Started analysis of H12_R1_001.fastq.gz
+Started analysis of H12_R2_001.fastq.gz
+Approx 90% complete for H10_R1_001.fastq.gz
+Approx 90% complete for H10_R2_001.fastq.gz
+Approx 95% complete for H10_R1_001.fastq.gz
+Approx 5% complete for H12_R1_001.fastq.gz
+Approx 5% complete for H12_R2_001.fastq.gz
+Approx 95% complete for H10_R2_001.fastq.gz
+Approx 10% complete for H12_R1_001.fastq.gz
+Started analysis of H16_R1_001.fastq.gz
+Approx 10% complete for H12_R2_001.fastq.gz
+Started analysis of H16_R2_001.fastq.gz
+Approx 15% complete for H12_R1_001.fastq.gz
+Approx 5% complete for H16_R1_001.fastq.gz
+Approx 15% complete for H12_R2_001.fastq.gz
+Approx 5% complete for H16_R2_001.fastq.gz
+Approx 10% complete for H16_R1_001.fastq.gz
+Approx 20% complete for H12_R1_001.fastq.gz
+Approx 20% complete for H12_R2_001.fastq.gz
+Approx 10% complete for H16_R2_001.fastq.gz
+Approx 15% complete for H16_R1_001.fastq.gz
+Approx 15% complete for H16_R2_001.fastq.gz
+Approx 25% complete for H12_R2_001.fastq.gz
+Approx 25% complete for H12_R1_001.fastq.gz
+Approx 20% complete for H16_R1_001.fastq.gz
+Approx 20% complete for H16_R2_001.fastq.gz
+Approx 30% complete for H12_R1_001.fastq.gz
+Approx 30% complete for H12_R2_001.fastq.gz
+Approx 25% complete for H16_R1_001.fastq.gz
+Approx 25% complete for H16_R2_001.fastq.gz
+Approx 35% complete for H12_R2_001.fastq.gz
+Approx 35% complete for H12_R1_001.fastq.gz
+Approx 30% complete for H16_R1_001.fastq.gz
+Approx 30% complete for H16_R2_001.fastq.gz
+Approx 40% complete for H12_R2_001.fastq.gz
+Approx 40% complete for H12_R1_001.fastq.gz
+Approx 35% complete for H16_R1_001.fastq.gz
+Approx 35% complete for H16_R2_001.fastq.gz
+Approx 45% complete for H12_R2_001.fastq.gz
+Approx 45% complete for H12_R1_001.fastq.gz
+Approx 40% complete for H16_R1_001.fastq.gz
+Approx 40% complete for H16_R2_001.fastq.gz
+Approx 50% complete for H12_R1_001.fastq.gz
+Approx 50% complete for H12_R2_001.fastq.gz
+Approx 45% complete for H16_R1_001.fastq.gz
+Approx 45% complete for H16_R2_001.fastq.gz
+Approx 55% complete for H12_R1_001.fastq.gz
+Approx 50% complete for H16_R1_001.fastq.gz
+Approx 55% complete for H12_R2_001.fastq.gz
+Approx 50% complete for H16_R2_001.fastq.gz
+Approx 55% complete for H16_R1_001.fastq.gz
+Approx 60% complete for H12_R2_001.fastq.gz
+Approx 60% complete for H12_R1_001.fastq.gz
+Approx 55% complete for H16_R2_001.fastq.gz
+Approx 60% complete for H16_R1_001.fastq.gz
+Approx 65% complete for H12_R1_001.fastq.gz
+Approx 65% complete for H12_R2_001.fastq.gz
+Approx 60% complete for H16_R2_001.fastq.gz
+Approx 65% complete for H16_R1_001.fastq.gz
+Approx 70% complete for H12_R1_001.fastq.gz
+Approx 65% complete for H16_R2_001.fastq.gz
+Approx 70% complete for H12_R2_001.fastq.gz
+Approx 70% complete for H16_R1_001.fastq.gz
+Approx 75% complete for H12_R1_001.fastq.gz
+Approx 70% complete for H16_R2_001.fastq.gz
+Approx 75% complete for H12_R2_001.fastq.gz
+Approx 75% complete for H16_R1_001.fastq.gz
+Approx 75% complete for H16_R2_001.fastq.gz
+Approx 80% complete for H12_R1_001.fastq.gz
+Approx 80% complete for H12_R2_001.fastq.gz
+Approx 80% complete for H16_R1_001.fastq.gz
+Approx 80% complete for H16_R2_001.fastq.gz
+Approx 85% complete for H12_R1_001.fastq.gz
+Approx 85% complete for H16_R1_001.fastq.gz
+Approx 85% complete for H12_R2_001.fastq.gz
+Approx 85% complete for H16_R2_001.fastq.gz
+Approx 90% complete for H12_R1_001.fastq.gz
+Approx 90% complete for H16_R1_001.fastq.gz
+Approx 90% complete for H12_R2_001.fastq.gz
+Approx 90% complete for H16_R2_001.fastq.gz
+Approx 95% complete for H12_R1_001.fastq.gz
+Approx 95% complete for H16_R1_001.fastq.gz
+Approx 95% complete for H12_R2_001.fastq.gz
+Approx 95% complete for H16_R2_001.fastq.gz
+Started analysis of H17_R1_001.fastq.gz
+Started analysis of H17_R2_001.fastq.gz
+Started analysis of H18_R1_001.fastq.gz
+Started analysis of H18_R2_001.fastq.gz
+Approx 5% complete for H17_R1_001.fastq.gz
+Approx 5% complete for H17_R2_001.fastq.gz
+Approx 5% complete for H18_R1_001.fastq.gz
+Approx 5% complete for H18_R2_001.fastq.gz
+Approx 10% complete for H17_R1_001.fastq.gz
+Approx 10% complete for H17_R2_001.fastq.gz
+Approx 10% complete for H18_R1_001.fastq.gz
+Approx 10% complete for H18_R2_001.fastq.gz
+Approx 15% complete for H17_R1_001.fastq.gz
+Approx 15% complete for H17_R2_001.fastq.gz
+Approx 15% complete for H18_R1_001.fastq.gz
+Approx 15% complete for H18_R2_001.fastq.gz
+Approx 20% complete for H17_R1_001.fastq.gz
+Approx 20% complete for H17_R2_001.fastq.gz
+Approx 20% complete for H18_R1_001.fastq.gz
+Approx 20% complete for H18_R2_001.fastq.gz
+Approx 25% complete for H17_R1_001.fastq.gz
+Approx 25% complete for H18_R1_001.fastq.gz
+Approx 25% complete for H17_R2_001.fastq.gz
+Approx 25% complete for H18_R2_001.fastq.gz
+Approx 30% complete for H18_R2_001.fastq.gz
+Approx 30% complete for H17_R1_001.fastq.gz
+Approx 30% complete for H17_R2_001.fastq.gz
+Approx 30% complete for H18_R1_001.fastq.gz
+Approx 35% complete for H18_R2_001.fastq.gz
+Approx 35% complete for H17_R1_001.fastq.gz
+Approx 35% complete for H18_R1_001.fastq.gz
+Approx 35% complete for H17_R2_001.fastq.gz
+Approx 40% complete for H18_R2_001.fastq.gz
+Approx 40% complete for H18_R1_001.fastq.gz
+Approx 40% complete for H17_R2_001.fastq.gz
+Approx 40% complete for H17_R1_001.fastq.gz
+Approx 45% complete for H18_R2_001.fastq.gz
+Approx 45% complete for H18_R1_001.fastq.gz
+Approx 45% complete for H17_R2_001.fastq.gz
+Approx 45% complete for H17_R1_001.fastq.gz
+Approx 50% complete for H18_R2_001.fastq.gz
+Approx 50% complete for H18_R1_001.fastq.gz
+Approx 50% complete for H17_R2_001.fastq.gz
+Approx 50% complete for H17_R1_001.fastq.gz
+Approx 55% complete for H18_R2_001.fastq.gz
+Approx 55% complete for H18_R1_001.fastq.gz
+Approx 55% complete for H17_R2_001.fastq.gz
+Approx 55% complete for H17_R1_001.fastq.gz
+Approx 60% complete for H18_R2_001.fastq.gz
+Approx 60% complete for H18_R1_001.fastq.gz
+Approx 60% complete for H17_R2_001.fastq.gz
+Approx 60% complete for H17_R1_001.fastq.gz
+Approx 65% complete for H18_R2_001.fastq.gz
+Approx 65% complete for H18_R1_001.fastq.gz
+Approx 70% complete for H18_R2_001.fastq.gz
+Approx 65% complete for H17_R2_001.fastq.gz
+Approx 65% complete for H17_R1_001.fastq.gz
+Approx 70% complete for H18_R1_001.fastq.gz
+Approx 75% complete for H18_R2_001.fastq.gz
+Approx 70% complete for H17_R2_001.fastq.gz
+Approx 70% complete for H17_R1_001.fastq.gz
+Approx 75% complete for H18_R1_001.fastq.gz
+Approx 80% complete for H18_R2_001.fastq.gz
+Approx 75% complete for H17_R2_001.fastq.gz
+Approx 75% complete for H17_R1_001.fastq.gz
+Approx 80% complete for H18_R1_001.fastq.gz
+Approx 85% complete for H18_R2_001.fastq.gz
+Approx 80% complete for H17_R2_001.fastq.gz
+Approx 80% complete for H17_R1_001.fastq.gz
+Approx 85% complete for H18_R1_001.fastq.gz
+Approx 90% complete for H18_R2_001.fastq.gz
+Approx 85% complete for H17_R2_001.fastq.gz
+Approx 90% complete for H18_R1_001.fastq.gz
+Approx 85% complete for H17_R1_001.fastq.gz
+Approx 95% complete for H18_R2_001.fastq.gz
+Approx 90% complete for H17_R2_001.fastq.gz
+Approx 95% complete for H18_R1_001.fastq.gz
+Approx 90% complete for H17_R1_001.fastq.gz
+Started analysis of H4_R1_001.fastq.gz
+Approx 95% complete for H17_R2_001.fastq.gz
+Started analysis of H4_R2_001.fastq.gz
+Approx 95% complete for H17_R1_001.fastq.gz
+Approx 5% complete for H4_R1_001.fastq.gz
+Started analysis of H5_R1_001.fastq.gz
+Approx 5% complete for H4_R2_001.fastq.gz
+Started analysis of H5_R2_001.fastq.gz
+Approx 10% complete for H4_R1_001.fastq.gz
+Approx 5% complete for H5_R1_001.fastq.gz
+Approx 10% complete for H4_R2_001.fastq.gz
+Approx 5% complete for H5_R2_001.fastq.gz
+Approx 15% complete for H4_R1_001.fastq.gz
+Approx 10% complete for H5_R1_001.fastq.gz
+Approx 15% complete for H4_R2_001.fastq.gz
+Approx 10% complete for H5_R2_001.fastq.gz
+Approx 20% complete for H4_R1_001.fastq.gz
+Approx 15% complete for H5_R1_001.fastq.gz
+Approx 20% complete for H4_R2_001.fastq.gz
+Approx 15% complete for H5_R2_001.fastq.gz
+Approx 25% complete for H4_R1_001.fastq.gz
+Approx 20% complete for H5_R1_001.fastq.gz
+Approx 20% complete for H5_R2_001.fastq.gz
+Approx 25% complete for H4_R2_001.fastq.gz
+Approx 30% complete for H4_R1_001.fastq.gz
+Approx 25% complete for H5_R1_001.fastq.gz
+Approx 25% complete for H5_R2_001.fastq.gz
+Approx 35% complete for H4_R1_001.fastq.gz
+Approx 30% complete for H4_R2_001.fastq.gz
+Approx 30% complete for H5_R1_001.fastq.gz
+Approx 30% complete for H5_R2_001.fastq.gz
+Approx 40% complete for H4_R1_001.fastq.gz
+Approx 35% complete for H4_R2_001.fastq.gz
+Approx 35% complete for H5_R1_001.fastq.gz
+Approx 35% complete for H5_R2_001.fastq.gz
+Approx 45% complete for H4_R1_001.fastq.gz
+Approx 40% complete for H4_R2_001.fastq.gz
+Approx 40% complete for H5_R1_001.fastq.gz
+Approx 40% complete for H5_R2_001.fastq.gz
+Approx 45% complete for H4_R2_001.fastq.gz
+Approx 50% complete for H4_R1_001.fastq.gz
+Approx 45% complete for H5_R1_001.fastq.gz
+Approx 45% complete for H5_R2_001.fastq.gz
+Approx 50% complete for H4_R2_001.fastq.gz
+Approx 55% complete for H4_R1_001.fastq.gz
+Approx 50% complete for H5_R1_001.fastq.gz
+Approx 50% complete for H5_R2_001.fastq.gz
+Approx 55% complete for H4_R2_001.fastq.gz
+Approx 55% complete for H5_R1_001.fastq.gz
+Approx 60% complete for H4_R1_001.fastq.gz
+Approx 55% complete for H5_R2_001.fastq.gz
+Approx 60% complete for H4_R2_001.fastq.gz
+Approx 60% complete for H5_R1_001.fastq.gz
+Approx 60% complete for H5_R2_001.fastq.gz
+Approx 65% complete for H4_R1_001.fastq.gz
+Approx 65% complete for H5_R2_001.fastq.gz
+Approx 65% complete for H5_R1_001.fastq.gz
+Approx 65% complete for H4_R2_001.fastq.gz
+Approx 70% complete for H4_R1_001.fastq.gz
+Approx 70% complete for H5_R1_001.fastq.gz
+Approx 70% complete for H5_R2_001.fastq.gz
+Approx 70% complete for H4_R2_001.fastq.gz
+Approx 75% complete for H4_R1_001.fastq.gz
+Approx 75% complete for H5_R2_001.fastq.gz
+Approx 75% complete for H5_R1_001.fastq.gz
+Approx 75% complete for H4_R2_001.fastq.gz
+Approx 80% complete for H4_R1_001.fastq.gz
+Approx 80% complete for H5_R2_001.fastq.gz
+Approx 80% complete for H5_R1_001.fastq.gz
+Approx 80% complete for H4_R2_001.fastq.gz
+Approx 85% complete for H4_R1_001.fastq.gz
+Approx 85% complete for H5_R2_001.fastq.gz
+Approx 85% complete for H5_R1_001.fastq.gz
+Approx 85% complete for H4_R2_001.fastq.gz
+Approx 90% complete for H4_R1_001.fastq.gz
+Approx 90% complete for H5_R2_001.fastq.gz
+Approx 90% complete for H5_R1_001.fastq.gz
+Approx 90% complete for H4_R2_001.fastq.gz
+Approx 95% complete for H4_R1_001.fastq.gz
+Approx 95% complete for H5_R2_001.fastq.gz
+Approx 95% complete for H5_R1_001.fastq.gz
+Approx 95% complete for H4_R2_001.fastq.gz
+Started analysis of H6_R1_001.fastq.gz
+Started analysis of H6_R2_001.fastq.gz
+Approx 5% complete for H6_R1_001.fastq.gz
+Approx 5% complete for H6_R2_001.fastq.gz
+Approx 10% complete for H6_R1_001.fastq.gz
+Approx 10% complete for H6_R2_001.fastq.gz
+Approx 15% complete for H6_R1_001.fastq.gz
+Approx 15% complete for H6_R2_001.fastq.gz
+Approx 20% complete for H6_R1_001.fastq.gz
+Approx 20% complete for H6_R2_001.fastq.gz
+Approx 25% complete for H6_R1_001.fastq.gz
+Approx 25% complete for H6_R2_001.fastq.gz
+Approx 30% complete for H6_R1_001.fastq.gz
+Approx 30% complete for H6_R2_001.fastq.gz
+Approx 35% complete for H6_R1_001.fastq.gz
+Approx 35% complete for H6_R2_001.fastq.gz
+Approx 40% complete for H6_R1_001.fastq.gz
+Approx 40% complete for H6_R2_001.fastq.gz
+Approx 45% complete for H6_R1_001.fastq.gz
+Approx 45% complete for H6_R2_001.fastq.gz
+Approx 50% complete for H6_R1_001.fastq.gz
+Approx 50% complete for H6_R2_001.fastq.gz
+Approx 55% complete for H6_R1_001.fastq.gz
+Approx 55% complete for H6_R2_001.fastq.gz
+Approx 60% complete for H6_R1_001.fastq.gz
+Approx 60% complete for H6_R2_001.fastq.gz
+Approx 65% complete for H6_R1_001.fastq.gz
+Approx 65% complete for H6_R2_001.fastq.gz
+Approx 70% complete for H6_R1_001.fastq.gz
+Approx 70% complete for H6_R2_001.fastq.gz
+Approx 75% complete for H6_R1_001.fastq.gz
+Approx 75% complete for H6_R2_001.fastq.gz
+Approx 80% complete for H6_R1_001.fastq.gz
+Approx 80% complete for H6_R2_001.fastq.gz
+Approx 85% complete for H6_R1_001.fastq.gz
+Approx 85% complete for H6_R2_001.fastq.gz
+Approx 90% complete for H6_R1_001.fastq.gz
+Approx 90% complete for H6_R2_001.fastq.gz
+Approx 95% complete for H6_R1_001.fastq.gz
+Approx 95% complete for H6_R2_001.fastq.gz

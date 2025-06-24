@@ -1,0 +1,6 @@
+/var/spool/slurmd/job3453957/slurm_script: line 35: bgzip: command not found
+index: failed to open ADARonly_joint_output.vcf.gz
+/var/spool/slurmd/job3453957/slurm_script: line 35: bgzip: command not found
+index: failed to open PCBP2_FLAG_ADARmut_joint_output.vcf.gz
+/var/spool/slurmd/job3453957/slurm_script: line 35: bgzip: command not found
+index: failed to open PCBP2_FLAG_ADARwt_joint_output.vcf.gz

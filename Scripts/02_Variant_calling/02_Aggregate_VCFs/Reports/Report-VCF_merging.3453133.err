@@ -1,0 +1,110 @@
+Using GATK jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar defined in environment variable GATK_LOCAL_JAR
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar CombineGVCFs -R /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/01__Reference_Genome/Gencode.v47.GRCh38.primary_assembly.U2AF1_masking.genome.fa --variant H4.g.vcf.gz --variant H5.g.vcf.gz --variant H6.g.vcf.gz -O Merged_VCFs/PCBP2_FLAG_ADARwt.g.vcf.gz -G StandardAnnotation -G AS_StandardAnnotation -G StandardHCAnnotation
+11:26:39.435 WARN  GATKAnnotationPluginDescriptor - Redundant enabled annotation group (StandardAnnotation) is enabled for this tool by default
+11:26:39.609 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/ceph-fast/package/u22/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+11:26:39.648 INFO  CombineGVCFs - ------------------------------------------------------------
+11:26:39.650 INFO  CombineGVCFs - The Genome Analysis Toolkit (GATK) v4.4.0.0
+11:26:39.651 INFO  CombineGVCFs - For support and documentation go to https://software.broadinstitute.org/gatk/
+11:26:39.651 INFO  CombineGVCFs - Executing as kgurashi@imm-wn4 on Linux v5.15.0-140-generic amd64
+11:26:39.651 INFO  CombineGVCFs - Java runtime: Java HotSpot(TM) 64-Bit Server VM v21.0.2+13-LTS-58
+11:26:39.651 INFO  CombineGVCFs - Start Date/Time: 28 May 2025, 11:26:39 BST
+11:26:39.651 INFO  CombineGVCFs - ------------------------------------------------------------
+11:26:39.651 INFO  CombineGVCFs - ------------------------------------------------------------
+11:26:39.652 INFO  CombineGVCFs - HTSJDK Version: 3.0.5
+11:26:39.652 INFO  CombineGVCFs - Picard Version: 3.0.0
+11:26:39.652 INFO  CombineGVCFs - Built for Spark Version: 3.3.1
+11:26:39.652 INFO  CombineGVCFs - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+11:26:39.652 INFO  CombineGVCFs - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+11:26:39.653 INFO  CombineGVCFs - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+11:26:39.653 INFO  CombineGVCFs - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+11:26:39.653 INFO  CombineGVCFs - Deflater: IntelDeflater
+11:26:39.653 INFO  CombineGVCFs - Inflater: IntelInflater
+11:26:39.653 INFO  CombineGVCFs - GCS max retries/reopens: 20
+11:26:39.653 INFO  CombineGVCFs - Requester pays: disabled
+11:26:39.654 INFO  CombineGVCFs - Initializing engine
+11:26:39.980 INFO  FeatureManager - Using codec VCFCodec to read file file:///ceph/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/H4.g.vcf.gz
+11:26:40.219 INFO  FeatureManager - Using codec VCFCodec to read file file:///ceph/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/H5.g.vcf.gz
+11:26:40.414 INFO  FeatureManager - Using codec VCFCodec to read file file:///ceph/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/H6.g.vcf.gz
+11:26:40.853 INFO  CombineGVCFs - Done initializing engine
+11:26:40.889 INFO  ProgressMeter - Starting traversal
+11:26:40.890 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+11:26:41.074 WARN  ReferenceConfidenceVariantContextMerger - Detected invalid annotations: When trying to merge variant contexts at location chr1:14534 the annotation MLEAC=[1, 0] was not a numerical value and was ignored
+11:26:50.900 INFO  ProgressMeter -        chr1:15063571              0.2                829000        4971514.2
+11:27:00.896 INFO  ProgressMeter -        chr1:32377731              0.3               1863000        5587323.8
+11:27:10.901 INFO  ProgressMeter -        chr1:50975553              0.5               2955000        5907833.8
+11:27:20.901 INFO  ProgressMeter -        chr1:93120494              0.7               4096000        6142310.9
+11:27:30.903 INFO  ProgressMeter -       chr1:147259761              0.8               5115000        6136527.2
+11:27:40.904 INFO  ProgressMeter -       chr1:164784731              1.0               6312000        6310527.5
+11:27:50.906 INFO  ProgressMeter -       chr1:212618452              1.2               7563000        6481090.0
+11:28:00.910 INFO  ProgressMeter -         chr2:6922189              1.3               8716000        6535366.2
+11:28:10.911 INFO  ProgressMeter -        chr2:46512666              1.5               9871000        6579204.6
+11:28:20.914 INFO  ProgressMeter -        chr2:86495198              1.7              10971000        6581020.6
+11:28:30.918 INFO  ProgressMeter -       chr2:131107555              1.8              12094000        6595108.5
+11:28:40.922 INFO  ProgressMeter -       chr2:178978378              2.0              13102000        6549253.5
+11:28:50.923 INFO  ProgressMeter -       chr2:230216978              2.2              14338000        6615909.9
+11:29:00.924 INFO  ProgressMeter -        chr3:21427160              2.3              15415000        6604824.5
+11:29:10.929 INFO  ProgressMeter -        chr3:52290043              2.5              16538000        6613480.5
+11:29:20.930 INFO  ProgressMeter -       chr3:124807934              2.7              17657000        6619720.1
+11:29:30.937 INFO  ProgressMeter -       chr3:171448107              2.8              18863000        6655728.4
+11:29:40.945 INFO  ProgressMeter -         chr4:2806444              3.0              19939000        6644303.1
+11:29:50.953 INFO  ProgressMeter -        chr4:78717299              3.2              21145000        6675155.1
+11:30:00.958 INFO  ProgressMeter -       chr4:155346814              3.3              22400000        6717716.0
+11:30:10.961 INFO  ProgressMeter -        chr5:43480423              3.5              23591000        6738007.6
+11:30:20.961 INFO  ProgressMeter -       chr5:110666846              3.7              24775000        6754638.3
+11:30:30.964 INFO  ProgressMeter -       chr5:160117126              3.8              26008000        6782513.5
+11:30:40.964 INFO  ProgressMeter -        chr6:27808980              4.0              27264000        6813899.0
+11:30:50.970 INFO  ProgressMeter -        chr6:49629906              4.2              28453000        6826535.5
+11:31:00.970 INFO  ProgressMeter -       chr6:125295550              4.3              29644000        6838818.8
+11:31:10.970 INFO  ProgressMeter -         chr7:4770193              4.5              30786000        6839306.9
+11:31:21.305 INFO  ProgressMeter -        chr7:63196693              4.7              31857000        6816397.1
+11:31:31.308 INFO  ProgressMeter -       chr7:103099045              4.8              32981000        6813833.9
+11:31:41.324 INFO  ProgressMeter -       chr7:158602459              5.0              34184000        6826923.7
+11:31:51.333 INFO  ProgressMeter -        chr8:54409383              5.2              35371000        6836230.8
+11:32:01.335 INFO  ProgressMeter -       chr8:124463672              5.3              36610000        6854842.5
+11:32:11.342 INFO  ProgressMeter -        chr9:16918234              5.5              37788000        6861147.8
+11:32:21.345 INFO  ProgressMeter -        chr9:92640616              5.7              38748000        6828743.9
+11:32:31.349 INFO  ProgressMeter -       chr9:131139241              5.8              40018000        6851263.2
+11:32:41.358 INFO  ProgressMeter -       chr10:26559987              6.0              41229000        6862597.7
+11:32:51.358 INFO  ProgressMeter -       chr10:79840144              6.2              42240000        6841076.7
+11:33:01.361 INFO  ProgressMeter -      chr10:124758672              6.3              43456000        6852979.6
+11:33:11.362 INFO  ProgressMeter -       chr11:36455713              6.5              44619000        6856181.4
+11:33:21.368 INFO  ProgressMeter -       chr11:67297131              6.7              45800000        6861817.3
+11:33:31.373 INFO  ProgressMeter -      chr11:112152331              6.8              47048000        6876971.8
+11:33:41.375 INFO  ProgressMeter -        chr12:9130747              7.0              48299000        6891898.6
+11:33:51.379 INFO  ProgressMeter -       chr12:50790103              7.2              49408000        6886324.4
+11:34:01.383 INFO  ProgressMeter -       chr12:93572316              7.3              50587000        6890506.8
+11:34:11.387 INFO  ProgressMeter -      chr12:123652515              7.5              51840000        6904389.8
+11:34:21.391 INFO  ProgressMeter -       chr13:44436153              7.7              52813000        6881157.7
+11:34:32.718 INFO  ProgressMeter -       chr14:18601655              7.9              53905000        6854843.0
+11:34:42.717 INFO  ProgressMeter -       chr14:67648977              8.0              55056000        6855904.7
+11:34:55.242 INFO  ProgressMeter -       chr15:20195273              8.2              56202000        6821293.3
+11:35:05.245 INFO  ProgressMeter -       chr15:50765672              8.4              57472000        6837089.0
+11:35:15.251 INFO  ProgressMeter -       chr15:77449211              8.6              58616000        6837532.4
+11:35:25.255 INFO  ProgressMeter -        chr16:2661435              8.7              59854000        6848740.9
+11:35:35.259 INFO  ProgressMeter -       chr16:23675335              8.9              60675000        6812720.8
+11:35:45.264 INFO  ProgressMeter -       chr16:67627299              9.1              61674000        6797606.1
+11:35:55.264 INFO  ProgressMeter -        chr17:1644803              9.2              62829000        6799994.2
+11:36:05.270 INFO  ProgressMeter -       chr17:29613769              9.4              64044000        6808604.1
+11:36:15.271 INFO  ProgressMeter -       chr17:48547395              9.6              65302000        6821465.2
+11:36:25.272 INFO  ProgressMeter -       chr17:76268008              9.7              66469000        6824554.5
+11:36:35.279 INFO  ProgressMeter -       chr18:32413154              9.9              67660000        6829870.7
+11:36:45.286 INFO  ProgressMeter -        chr19:4123945             10.1              68897000        6839588.6
+11:36:55.287 INFO  ProgressMeter -       chr19:16644171             10.2              70098000        6845541.2
+11:37:05.291 INFO  ProgressMeter -       chr19:40209034             10.4              71262000        6847714.8
+11:37:15.298 INFO  ProgressMeter -       chr19:52556375             10.6              72451000        6852151.9
+11:37:25.303 INFO  ProgressMeter -       chr20:25013868             10.7              73663000        6858614.0
+11:37:35.303 INFO  ProgressMeter -       chr20:60323156             10.9              74844000        6862088.6
+11:37:45.306 INFO  ProgressMeter -       chr21:42577992             11.1              75979000        6861284.0
+11:37:55.307 INFO  ProgressMeter -       chr22:26778386             11.2              77043000        6854186.7
+11:38:05.310 INFO  ProgressMeter -       chr22:50309269             11.4              78304000        6864556.9
+11:38:15.320 INFO  ProgressMeter -        chrX:81832988             11.6              79486000        6867743.1
+11:38:28.285 INFO  ProgressMeter -             chrM:564             11.8              80527000        6830158.5
+11:38:29.477 WARN  IntelInflater - Zero Bytes Written : 0
+11:38:29.582 WARN  IntelInflater - Zero Bytes Written : 0
+11:38:29.628 WARN  IntelInflater - Zero Bytes Written : 0
+11:38:29.649 INFO  ProgressMeter -      KI270757.1:6810             11.8              80651540        6827556.9
+11:38:29.649 INFO  ProgressMeter - Traversal complete. Processed 80651540 total variants in 11.8 minutes.
+11:38:29.734 INFO  CombineGVCFs - Shutting down engine
+[28 May 2025, 11:38:29 BST] org.broadinstitute.hellbender.tools.walkers.CombineGVCFs done. Elapsed time: 11.84 minutes.
+Runtime.totalMemory()=1560281088

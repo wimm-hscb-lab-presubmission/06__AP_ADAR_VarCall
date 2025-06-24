@@ -1,0 +1,1 @@
+/var/spool/slurmd/job3562647/slurm_script: line 23: ${find "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/Merged_VCFs" -type f -name '*joint_output.vcf'}: bad substitution

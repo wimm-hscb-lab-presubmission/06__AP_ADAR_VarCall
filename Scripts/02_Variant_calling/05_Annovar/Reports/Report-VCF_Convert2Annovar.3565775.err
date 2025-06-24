@@ -1,0 +1,12 @@
+WARNING to old ANNOVAR users: this program no longer does line-to-line conversion for multi-sample VCF files. If you want to include all variants in output, use '-format vcf4old' or use '-format vcf4 -allsample -withfreq' instead.
+NOTICE: Finished reading 336021 lines from VCF file
+NOTICE: A total of 335769 locus in VCF file passed QC threshold, representing 335769 SNPs (335769 transitions and 0 transversions) and 0 indels/substitutions
+NOTICE: Finished writing 161891 SNP genotypes (161891 transitions and 0 transversions) and 0 indels/substitutions for 1 sample (but input contains 3 samples)
+WARNING to old ANNOVAR users: this program no longer does line-to-line conversion for multi-sample VCF files. If you want to include all variants in output, use '-format vcf4old' or use '-format vcf4 -allsample -withfreq' instead.
+NOTICE: Finished reading 308840 lines from VCF file
+NOTICE: A total of 308588 locus in VCF file passed QC threshold, representing 308588 SNPs (308588 transitions and 0 transversions) and 0 indels/substitutions
+NOTICE: Finished writing 149136 SNP genotypes (149136 transitions and 0 transversions) and 0 indels/substitutions for 1 sample (but input contains 3 samples)
+WARNING to old ANNOVAR users: this program no longer does line-to-line conversion for multi-sample VCF files. If you want to include all variants in output, use '-format vcf4old' or use '-format vcf4 -allsample -withfreq' instead.
+NOTICE: Finished reading 291524 lines from VCF file
+NOTICE: A total of 291272 locus in VCF file passed QC threshold, representing 291272 SNPs (291272 transitions and 0 transversions) and 0 indels/substitutions
+NOTICE: Finished writing 142241 SNP genotypes (142241 transitions and 0 transversions) and 0 indels/substitutions for 1 sample (but input contains 3 samples)

@@ -1,0 +1,15 @@
+WARNING to old ANNOVAR users: this program no longer does line-to-line conversion for multi-sample VCF files. If you want to include all variants in output, use '-format vcf4old' or use '-format vcf4 -allsample -withfreq' instead.
+NOTICE: Finished reading 765894 lines from VCF file
+NOTICE: A total of 765649 locus in VCF file passed QC threshold, representing 543826 SNPs (418034 transitions and 125792 transversions) and 233880 indels/substitutions
+NOTICE: Finished writing 279235 SNP genotypes (210923 transitions and 68312 transversions) and 119095 indels/substitutions for 1 sample (but input contains 3 samples)
+WARNING: 11336 invalid alternative alleles found in input file
+WARNING to old ANNOVAR users: this program no longer does line-to-line conversion for multi-sample VCF files. If you want to include all variants in output, use '-format vcf4old' or use '-format vcf4 -allsample -withfreq' instead.
+NOTICE: Finished reading 832359 lines from VCF file
+NOTICE: A total of 832114 locus in VCF file passed QC threshold, representing 593653 SNPs (456262 transitions and 137391 transversions) and 251595 indels/substitutions
+NOTICE: Finished writing 301336 SNP genotypes (228347 transitions and 72989 transversions) and 124715 indels/substitutions for 1 sample (but input contains 3 samples)
+WARNING: 11907 invalid alternative alleles found in input file
+WARNING to old ANNOVAR users: this program no longer does line-to-line conversion for multi-sample VCF files. If you want to include all variants in output, use '-format vcf4old' or use '-format vcf4 -allsample -withfreq' instead.
+NOTICE: Finished reading 759175 lines from VCF file
+NOTICE: A total of 758930 locus in VCF file passed QC threshold, representing 533226 SNPs (404554 transitions and 128672 transversions) and 238239 indels/substitutions
+NOTICE: Finished writing 274492 SNP genotypes (205397 transitions and 69095 transversions) and 120470 indels/substitutions for 1 sample (but input contains 3 samples)
+WARNING: 11397 invalid alternative alleles found in input file
