@@ -26,9 +26,6 @@ files=(
   PCBP2_FLAG_ADARwt_joint_output_snps.vcf
 )
 
-out="nucleotide_counts.tsv"
-printf "file\tALT\tcount\tpercent\n" > "$out"
-
 for f in "${files[@]}"; do
   awk -v fname="$f" '
   BEGIN {a2g=0; t2c=0; rest=0; total=0}
