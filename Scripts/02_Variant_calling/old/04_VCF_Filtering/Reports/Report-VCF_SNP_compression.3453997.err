@@ -1,6 +1,0 @@
-Expected '+' or '-' with -m
-mv: cannot stat 'ADARonly_joint_output_snps_decomposed.vcf': No such file or directory
-Expected '+' or '-' with -m
-mv: cannot stat 'PCBP2_FLAG_ADARmut_joint_output_snps_decomposed.vcf': No such file or directory
-Expected '+' or '-' with -m
-mv: cannot stat 'PCBP2_FLAG_ADARwt_joint_output_snps_decomposed.vcf': No such file or directory

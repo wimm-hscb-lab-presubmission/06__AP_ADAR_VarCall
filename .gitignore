@@ -1,2 +1,9 @@
 Data/
 Results/
+# Job logs and resource reports
+*.log
+*.log.*
+*.out
+*.err
+*mem.tsv
+*read.tsv
