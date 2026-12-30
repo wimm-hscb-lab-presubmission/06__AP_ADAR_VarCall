@@ -7,3 +7,4 @@ Results/
 *.err
 *mem.tsv
 *read.tsv
+sps-*
