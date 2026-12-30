@@ -8,3 +8,4 @@ Results/
 *mem.tsv
 *read.tsv
 sps-*
+/Scripts/02_Variant_calling/old/
