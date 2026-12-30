@@ -1,0 +1,140 @@
+	STAR --runThreadN 12 --twopassMode Basic --genomeDir /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/02__STAR_Genome_Index/150bp/Gencode_v47 --readFilesIn H18_R1_001_val_1.fq.gz H18_R2_001_val_2.fq.gz --readFilesCommand zcat --outFilterMismatchNmax 999 --alignSJoverhangMin 8 --alignSJDBoverhangMin 1 --outFilterMismatchNoverLmax 0.04 --outSAMtype BAM SortedByCoordinate --limitBAMsortRAM 30000000000 --outFileNamePrefix /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/H18. --quantTranscriptomeBan IndelSoftclipSingleend --quantMode TranscriptomeSAM GeneCounts
+	STAR version: 2.7.11a   compiled: 2023-11-03T16:05:28+00:00 :/ceph/home/a/aowenson/Software/STAR-2.7.11a/source
+Sep 04 13:42:22 ..... started STAR run
+Sep 04 13:42:22 ..... loading genome
+Sep 04 13:42:38 ..... started 1st pass mapping
+Sep 04 13:51:28 ..... finished 1st pass mapping
+Sep 04 13:51:29 ..... inserting junctions into the genome indices
+Sep 04 13:54:01 ..... started mapping
+Sep 04 14:05:57 ..... finished mapping
+Sep 04 14:06:01 ..... started sorting BAM
+Sep 04 14:06:47 ..... finished successfully
+CBB Profiling started Thu Sep  4 13:42:22 2025
+SLURM_JOB_ID		3932347
+REQ_CPU_CORES		12
+REQ_MEMORY_GB		80.000000
+Starting profiling...
+
+                                                                                
+                                                                                
+                                   CPU (cores)                                  
+  12 +----------------------------------------------------------------------+   
+     |        + ################+        +       +        +        +        |   
+     |      #####            ####                                           |   
+     |    ###                   ## #         ########################       |   
+  10 |-+ ##                       #############                     ##    +-|   
+     |  ##                                                           #      |   
+     |  #                                                            #      |   
+     | #                                                             #      |   
+   8 |-#                                                             #    +-|   
+     | #                                                             #      |   
+     | #                                                             #      |   
+   6 |#+                                                             #    +-|   
+     |#                                                              #      |   
+     |#                                                              #      |   
+     |#                                                              #      |   
+   4 |#+                                                             #    +-|   
+     |#                                                              #      |   
+     |#                                                              #      |   
+     |#                                                              #      |   
+   2 |#+                                                             #    +-|   
+     |#                                                              #######|   
+     |#                                                              ##     |   
+     |        +        +        +        +       +        +        + #      |   
+   0 +----------------------------------------------------------------------+   
+     0       200      400      600      800     1000     1200     1400     1600 
+                               Job profiling step                               
+                                                                                
+
+                                                                                
+                                                                                
+                                   Memory (GB)                                  
+  80 +----------------------------------------------------------------------+   
+     |        +        +        +        +       +        +        +        |   
+     |                                                                      |   
+  70 |-+                                                                  +-|   
+     |                                                                      |   
+     |                                                                      |   
+  60 |-+                                                                  +-|   
+     |                                                                      |   
+     |                                                                      |   
+  50 |-+                                                                  +-|   
+     |                                                                      |   
+  40 |-+                                                                  +-|   
+     |                         #####                                        |   
+     |                       ##    ################################         |   
+  30 |-+     #################     #                              #       +-|   
+     |########                                                    #         |   
+     |#                                                           #         |   
+  20 |#+                                                          #       +-|   
+     |                                                            #         |   
+     |                                                            #         |   
+  10 |-+                                                           #      +-|   
+     |                                                             ##       |   
+     |        +        +        +        +       +        +        +##      |   
+   0 +----------------------------------------------------------------------+   
+     0       200      400      600      800     1000     1200     1400     1600 
+                               Job profiling step                               
+                                                                                
+
+                                                                                
+                                                                                
+                                  Data read (GB)                                
+    1 +---------------------------------------------------------------------+   
+      |        +        +       +        +        +        +       +        |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+  0.5 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+    0 |#####################################################################|   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+ -0.5 |-+                                                                 +-|   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |                                                                     |   
+      |        +        +       +        +        +        +       +        |   
+   -1 +---------------------------------------------------------------------+   
+      0       200      400     600      800      1000     1200    1400     1600 
+                                Job profiling step                              
+                                                                                
+
+                                                                                
+                                                                                
+                                Data written (GB)                               
+  45 +----------------------------------------------------------------------+   
+     |        +        +        +        +       +        +        +########|   
+     |                                                              #       |   
+  40 |-+                                                           ##     +-|   
+     |                                                             #        |   
+  35 |-+                                                        ####      +-|   
+     |                                                         ##           |   
+     |                                                       ###            |   
+  30 |-+                                                   ###            +-|   
+     |                                                    ##                |   
+  25 |-+                                                ###               +-|   
+     |                                                ###                   |   
+     |                                               ##                     |   
+  20 |-+                                           ###                    +-|   
+     |                                           ###                        |   
+  15 |-+                                        ##                        +-|   
+     |                                        ###                           |   
+     |                                       ##                             |   
+  10 |-+                                   ##                             +-|   
+     |                                   ###                                |   
+   5 |-+                                ##                                +-|   
+     |                                ###                                   |   
+     |        +        +        +    ##  +       +        +        +        |   
+   0 +----------------------------------------------------------------------+   
+     0       200      400      600      800     1000     1200     1400     1600 
+                               Job profiling step                               
+                                                                                

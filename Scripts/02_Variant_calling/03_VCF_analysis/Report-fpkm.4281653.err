@@ -1,0 +1,28 @@
+Import genomic features from the file as a GRanges object ... OK
+Prepare the 'metadata' data frame ... OK
+Make the TxDb object ... OK
+Warning messages:
+1: In call_fun_in_txdbmaker("makeTxDbFromGFF", ...) :
+  makeTxDbFromGFF() has moved to the txdbmaker package. Please call
+  txdbmaker::makeTxDbFromGFF() to get rid of this warning.
+2: In .get_cds_IDX(mcols0$type, mcols0$phase) :
+  The "phase" metadata column contains non-NA values for features of type
+  stop_codon. This information was ignored.
+
+Attaching package: ‘snow’
+
+The following objects are masked from ‘package:parallel’:
+
+    closeNode, clusterApply, clusterApplyLB, clusterCall, clusterEvalQ,
+    clusterExport, clusterMap, clusterSplit, makeCluster, parApply,
+    parCapply, parLapply, parRapply, parSapply, recvData, recvOneData,
+    sendData, splitIndices, stopCluster
+
+Error in reducer$value.cache[[as.character(idx)]] <- values : 
+  wrong args for environment subassignment
+Calls: summarizeOverlaps ... .bploop_impl -> .collect_result -> .reducer_add -> .reducer_add
+In addition: Warning message:
+In parallel::mccollect(wait = FALSE, timeout = 1) :
+  1 parallel job did not deliver a result
+Execution halted
+slurmstepd-imm-wn4: error: Detected 1 oom-kill event(s) in StepId=4281653.batch. Some of your processes may have been killed by the cgroup out-of-memory handler.

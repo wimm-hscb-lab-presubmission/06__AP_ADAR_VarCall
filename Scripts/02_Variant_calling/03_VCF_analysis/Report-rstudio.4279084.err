@@ -1,0 +1,15 @@
+Loading required package: future
+Import genomic features from the file as a GRanges object ... OK
+Prepare the 'metadata' data frame ... OK
+Make the TxDb object ... OK
+Warning messages:
+1: In call_fun_in_txdbmaker("makeTxDbFromGFF", ...) :
+  makeTxDbFromGFF() has moved to the txdbmaker package. Please call
+  txdbmaker::makeTxDbFromGFF() to get rid of this warning.
+2: In .get_cds_IDX(mcols0$type, mcols0$phase) :
+  The "phase" metadata column contains non-NA values for features of type
+  stop_codon. This information was ignored.
+Error in loadNamespace("snow") : there is no package called ‘snow’
+Calls: local ... loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart
+Execution halted
+slurmstepd-imm-wn3: error: *** JOB 4279084 ON imm-wn3 CANCELLED AT 2025-10-03T14:32:17 ***

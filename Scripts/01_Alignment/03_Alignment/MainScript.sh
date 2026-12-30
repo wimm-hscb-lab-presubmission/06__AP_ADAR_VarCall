@@ -41,7 +41,7 @@ generate_alignment_script() {
 #SBATCH --error=Reports/Report-%x.%j.err
 #SBATCH --time=08:00:00
 #SBATCH --ntasks=12
-#SBATCH --mem=35G
+#SBATCH --mem=80G
 #SBATCH --partition=short
 #SBATCH --mail-type=BEGIN,END,FAIL
 #SBATCH --mail-user=kristian.gurashi@ndcls.ox.ac.uk
@@ -50,7 +50,7 @@ generate_alignment_script() {
 # Loading modules
 ############################################################################## 
 
-module load STAR/2.7.3a
+module load STAR/2.7.11a
 module load samtools/1.17
 module load python-base/3.11.3
 module load python-cbrg/202501
@@ -62,11 +62,19 @@ cd /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/FASTQ_Trimmed
 
 # Align reads (Need to specify full FASTQ paths for STAR)
 STAR --runThreadN 12 \
-     --genomeDir /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/02__STAR_Genome_Index/149bp/Gencode_v47 \
+     --twopassMode Basic \
+     --genomeDir /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/02__STAR_Genome_Index/150bp/Gencode_v47 \
      --readFilesIn "$fq1" "$fq2" \
      --readFilesCommand zcat \
+     --outFilterMismatchNmax 999 \
+     --alignSJoverhangMin 8 \
+     --alignSJDBoverhangMin 1 \
+     --outFilterMismatchNoverLmax 0.04 \
+     --outSAMtype BAM SortedByCoordinate \
+     --limitBAMsortRAM 30000000000 \
      --outFileNamePrefix "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}." \
-     --outSAMtype BAM SortedByCoordinate
+     --quantTranscriptomeBan IndelSoftclipSingleend \
+     --quantMode TranscriptomeSAM GeneCounts
                               
 # Index BAM
 samtools index "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}.Aligned.sortedByCoord.out.bam"
@@ -75,10 +83,12 @@ samtools index "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Al
 samtools stats -@ 12 "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}.Aligned.sortedByCoord.out.bam" > "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/QC/${sample}.Aligned.sortedByCoord.out.bam.samtools_stats.txt"
 
 # Remove intermediate files
-rm -rf "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}.SJ.out.tab"
 rm -rf "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}.Log.progress.out"
 rm -rf "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}.Log.out"
 rm -rf "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}._STARtmp"
+
+
+rm -rf "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/${sample}.SJ.out.tab"
 
 EOF
 }

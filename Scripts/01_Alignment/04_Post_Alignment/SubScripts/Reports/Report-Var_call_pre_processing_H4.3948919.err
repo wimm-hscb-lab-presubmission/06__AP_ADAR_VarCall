@@ -1,0 +1,900 @@
+INFO	2025-09-05 11:02:25	AddOrReplaceReadGroups	
+
+********** NOTE: Picard's command line syntax is changing.
+**********
+********** For more information, please see:
+********** 
+https://github.com/broadinstitute/picard/wiki/Command-Line-Syntax-Transition-For-Users-(Pre-Transition)
+**********
+********** The command line looks like this in the new syntax:
+**********
+**********    AddOrReplaceReadGroups -CREATE_INDEX True -RGPL illumina -RGSM GM12878 -RGPU machine -RGLB library -RGID H4 -I /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/H4.Aligned.sortedByCoord.uniq.bam -O /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/01_Variant_calling_pre_processing/H4.Aligned.sortedByCoord.uniq.RGAssigned.bam
+**********
+
+
+11:02:25.581 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/ceph-fast/package/u22/picard-tools/2.27.2/lib/picard.jar!/com/intel/gkl/native/libgkl_compression.so
+[Fri Sep 05 11:02:25 BST 2025] AddOrReplaceReadGroups INPUT=/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Data/Alignment/H4.Aligned.sortedByCoord.uniq.bam OUTPUT=/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/01_Variant_calling_pre_processing/H4.Aligned.sortedByCoord.uniq.RGAssigned.bam RGID=H4 RGLB=library RGPL=illumina RGPU=machine RGSM=GM12878 CREATE_INDEX=true    VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json USE_JDK_DEFLATER=false USE_JDK_INFLATER=false
+[Fri Sep 05 11:02:25 BST 2025] Executing as kgurashi@imm-gn2 on Linux 6.8.0-65-generic amd64; Java HotSpot(TM) 64-Bit Server VM 21.0.2+13-LTS-58; Deflater: Intel; Inflater: Intel; Provider GCS is not available; Picard version: 2.27.2
+INFO	2025-09-05 11:02:25	AddOrReplaceReadGroups	Created read-group ID=H4 PL=illumina LB=library SM=GM12878
+
+INFO	2025-09-05 11:02:31	AddOrReplaceReadGroups	Processed     1,000,000 records.  Elapsed time: 00:00:05s.  Time for last 1,000,000:    5s.  Last read position: chr1:12,026,929
+INFO	2025-09-05 11:02:36	AddOrReplaceReadGroups	Processed     2,000,000 records.  Elapsed time: 00:00:10s.  Time for last 1,000,000:    4s.  Last read position: chr1:26,446,430
+INFO	2025-09-05 11:02:41	AddOrReplaceReadGroups	Processed     3,000,000 records.  Elapsed time: 00:00:16s.  Time for last 1,000,000:    5s.  Last read position: chr1:35,603,253
+INFO	2025-09-05 11:02:46	AddOrReplaceReadGroups	Processed     4,000,000 records.  Elapsed time: 00:00:20s.  Time for last 1,000,000:    4s.  Last read position: chr1:44,767,153
+INFO	2025-09-05 11:02:51	AddOrReplaceReadGroups	Processed     5,000,000 records.  Elapsed time: 00:00:25s.  Time for last 1,000,000:    4s.  Last read position: chr1:66,970,926
+INFO	2025-09-05 11:02:56	AddOrReplaceReadGroups	Processed     6,000,000 records.  Elapsed time: 00:00:30s.  Time for last 1,000,000:    5s.  Last read position: chr1:108,698,646
+INFO	2025-09-05 11:03:01	AddOrReplaceReadGroups	Processed     7,000,000 records.  Elapsed time: 00:00:35s.  Time for last 1,000,000:    4s.  Last read position: chr1:151,261,369
+INFO	2025-09-05 11:03:06	AddOrReplaceReadGroups	Processed     8,000,000 records.  Elapsed time: 00:00:40s.  Time for last 1,000,000:    4s.  Last read position: chr1:159,306,069
+INFO	2025-09-05 11:03:11	AddOrReplaceReadGroups	Processed     9,000,000 records.  Elapsed time: 00:00:45s.  Time for last 1,000,000:    4s.  Last read position: chr1:186,335,486
+INFO	2025-09-05 11:03:16	AddOrReplaceReadGroups	Processed    10,000,000 records.  Elapsed time: 00:00:50s.  Time for last 1,000,000:    4s.  Last read position: chr1:226,987,092
+INFO	2025-09-05 11:03:21	AddOrReplaceReadGroups	Processed    11,000,000 records.  Elapsed time: 00:00:55s.  Time for last 1,000,000:    4s.  Last read position: chr2:10,784,962
+INFO	2025-09-05 11:03:26	AddOrReplaceReadGroups	Processed    12,000,000 records.  Elapsed time: 00:01:00s.  Time for last 1,000,000:    5s.  Last read position: chr2:47,823,254
+INFO	2025-09-05 11:03:31	AddOrReplaceReadGroups	Processed    13,000,000 records.  Elapsed time: 00:01:05s.  Time for last 1,000,000:    4s.  Last read position: chr2:74,213,124
+INFO	2025-09-05 11:03:36	AddOrReplaceReadGroups	Processed    14,000,000 records.  Elapsed time: 00:01:10s.  Time for last 1,000,000:    4s.  Last read position: chr2:113,890,298
+INFO	2025-09-05 11:03:41	AddOrReplaceReadGroups	Processed    15,000,000 records.  Elapsed time: 00:01:15s.  Time for last 1,000,000:    4s.  Last read position: chr2:177,220,144
+INFO	2025-09-05 11:03:46	AddOrReplaceReadGroups	Processed    16,000,000 records.  Elapsed time: 00:01:20s.  Time for last 1,000,000:    4s.  Last read position: chr2:216,148,208
+INFO	2025-09-05 11:03:51	AddOrReplaceReadGroups	Processed    17,000,000 records.  Elapsed time: 00:01:25s.  Time for last 1,000,000:    5s.  Last read position: chr2:233,170,511
+INFO	2025-09-05 11:03:56	AddOrReplaceReadGroups	Processed    18,000,000 records.  Elapsed time: 00:01:30s.  Time for last 1,000,000:    4s.  Last read position: chr3:33,867,693
+INFO	2025-09-05 11:04:01	AddOrReplaceReadGroups	Processed    19,000,000 records.  Elapsed time: 00:01:35s.  Time for last 1,000,000:    4s.  Last read position: chr3:50,290,635
+INFO	2025-09-05 11:04:06	AddOrReplaceReadGroups	Processed    20,000,000 records.  Elapsed time: 00:01:40s.  Time for last 1,000,000:    4s.  Last read position: chr3:122,729,335
+INFO	2025-09-05 11:04:11	AddOrReplaceReadGroups	Processed    21,000,000 records.  Elapsed time: 00:01:45s.  Time for last 1,000,000:    4s.  Last read position: chr3:155,523,937
+INFO	2025-09-05 11:04:15	AddOrReplaceReadGroups	Processed    22,000,000 records.  Elapsed time: 00:01:50s.  Time for last 1,000,000:    4s.  Last read position: chr3:196,706,899
+INFO	2025-09-05 11:04:20	AddOrReplaceReadGroups	Processed    23,000,000 records.  Elapsed time: 00:01:55s.  Time for last 1,000,000:    4s.  Last read position: chr4:56,441,750
+INFO	2025-09-05 11:04:25	AddOrReplaceReadGroups	Processed    24,000,000 records.  Elapsed time: 00:02:00s.  Time for last 1,000,000:    4s.  Last read position: chr4:142,028,202
+INFO	2025-09-05 11:04:30	AddOrReplaceReadGroups	Processed    25,000,000 records.  Elapsed time: 00:02:05s.  Time for last 1,000,000:    4s.  Last read position: chr5:37,182,959
+INFO	2025-09-05 11:04:36	AddOrReplaceReadGroups	Processed    26,000,000 records.  Elapsed time: 00:02:10s.  Time for last 1,000,000:    5s.  Last read position: chr5:122,829,683
+INFO	2025-09-05 11:04:40	AddOrReplaceReadGroups	Processed    27,000,000 records.  Elapsed time: 00:02:15s.  Time for last 1,000,000:    4s.  Last read position: chr5:141,584,181
+INFO	2025-09-05 11:04:45	AddOrReplaceReadGroups	Processed    28,000,000 records.  Elapsed time: 00:02:20s.  Time for last 1,000,000:    4s.  Last read position: chr5:176,347,556
+INFO	2025-09-05 11:04:50	AddOrReplaceReadGroups	Processed    29,000,000 records.  Elapsed time: 00:02:25s.  Time for last 1,000,000:    4s.  Last read position: chr6:24,976,481
+INFO	2025-09-05 11:04:55	AddOrReplaceReadGroups	Processed    30,000,000 records.  Elapsed time: 00:02:29s.  Time for last 1,000,000:    4s.  Last read position: chr6:32,828,725
+INFO	2025-09-05 11:05:00	AddOrReplaceReadGroups	Processed    31,000,000 records.  Elapsed time: 00:02:34s.  Time for last 1,000,000:    4s.  Last read position: chr6:42,884,674
+INFO	2025-09-05 11:05:04	AddOrReplaceReadGroups	Processed    32,000,000 records.  Elapsed time: 00:02:39s.  Time for last 1,000,000:    4s.  Last read position: chr6:73,518,122
+INFO	2025-09-05 11:05:09	AddOrReplaceReadGroups	Processed    33,000,000 records.  Elapsed time: 00:02:43s.  Time for last 1,000,000:    4s.  Last read position: chr6:108,211,868
+INFO	2025-09-05 11:05:14	AddOrReplaceReadGroups	Processed    34,000,000 records.  Elapsed time: 00:02:48s.  Time for last 1,000,000:    4s.  Last read position: chr6:161,117,236
+INFO	2025-09-05 11:05:19	AddOrReplaceReadGroups	Processed    35,000,000 records.  Elapsed time: 00:02:53s.  Time for last 1,000,000:    4s.  Last read position: chr7:30,160,205
+INFO	2025-09-05 11:05:24	AddOrReplaceReadGroups	Processed    36,000,000 records.  Elapsed time: 00:02:58s.  Time for last 1,000,000:    5s.  Last read position: chr7:100,090,627
+INFO	2025-09-05 11:05:29	AddOrReplaceReadGroups	Processed    37,000,000 records.  Elapsed time: 00:03:03s.  Time for last 1,000,000:    5s.  Last read position: chr8:11,786,679
+INFO	2025-09-05 11:05:34	AddOrReplaceReadGroups	Processed    38,000,000 records.  Elapsed time: 00:03:08s.  Time for last 1,000,000:    4s.  Last read position: chr8:54,048,053
+INFO	2025-09-05 11:05:39	AddOrReplaceReadGroups	Processed    39,000,000 records.  Elapsed time: 00:03:13s.  Time for last 1,000,000:    4s.  Last read position: chr8:100,153,602
+INFO	2025-09-05 11:05:43	AddOrReplaceReadGroups	Processed    40,000,000 records.  Elapsed time: 00:03:18s.  Time for last 1,000,000:    4s.  Last read position: chr8:125,431,149
+INFO	2025-09-05 11:05:49	AddOrReplaceReadGroups	Processed    41,000,000 records.  Elapsed time: 00:03:23s.  Time for last 1,000,000:    5s.  Last read position: chr9:14,087,102
+INFO	2025-09-05 11:05:54	AddOrReplaceReadGroups	Processed    42,000,000 records.  Elapsed time: 00:03:28s.  Time for last 1,000,000:    5s.  Last read position: chr9:83,661,719
+INFO	2025-09-05 11:05:59	AddOrReplaceReadGroups	Processed    43,000,000 records.  Elapsed time: 00:03:33s.  Time for last 1,000,000:    5s.  Last read position: chr9:128,693,723
+INFO	2025-09-05 11:06:04	AddOrReplaceReadGroups	Processed    44,000,000 records.  Elapsed time: 00:03:38s.  Time for last 1,000,000:    5s.  Last read position: chr10:15,103,726
+INFO	2025-09-05 11:06:09	AddOrReplaceReadGroups	Processed    45,000,000 records.  Elapsed time: 00:03:43s.  Time for last 1,000,000:    5s.  Last read position: chr10:74,151,274
+INFO	2025-09-05 11:06:14	AddOrReplaceReadGroups	Processed    46,000,000 records.  Elapsed time: 00:03:48s.  Time for last 1,000,000:    4s.  Last read position: chr10:119,042,759
+INFO	2025-09-05 11:06:19	AddOrReplaceReadGroups	Processed    47,000,000 records.  Elapsed time: 00:03:53s.  Time for last 1,000,000:    4s.  Last read position: chr11:17,077,179
+INFO	2025-09-05 11:06:24	AddOrReplaceReadGroups	Processed    48,000,000 records.  Elapsed time: 00:03:58s.  Time for last 1,000,000:    4s.  Last read position: chr11:62,594,002
+INFO	2025-09-05 11:06:28	AddOrReplaceReadGroups	Processed    49,000,000 records.  Elapsed time: 00:04:03s.  Time for last 1,000,000:    4s.  Last read position: chr11:67,400,285
+INFO	2025-09-05 11:06:33	AddOrReplaceReadGroups	Processed    50,000,000 records.  Elapsed time: 00:04:08s.  Time for last 1,000,000:    4s.  Last read position: chr11:110,236,138
+INFO	2025-09-05 11:06:38	AddOrReplaceReadGroups	Processed    51,000,000 records.  Elapsed time: 00:04:12s.  Time for last 1,000,000:    4s.  Last read position: chr11:126,263,347
+INFO	2025-09-05 11:06:43	AddOrReplaceReadGroups	Processed    52,000,000 records.  Elapsed time: 00:04:17s.  Time for last 1,000,000:    4s.  Last read position: chr12:6,770,486
+INFO	2025-09-05 11:06:48	AddOrReplaceReadGroups	Processed    53,000,000 records.  Elapsed time: 00:04:22s.  Time for last 1,000,000:    4s.  Last read position: chr12:42,159,913
+INFO	2025-09-05 11:06:52	AddOrReplaceReadGroups	Processed    54,000,000 records.  Elapsed time: 00:04:27s.  Time for last 1,000,000:    4s.  Last read position: chr12:53,475,344
+INFO	2025-09-05 11:06:57	AddOrReplaceReadGroups	Processed    55,000,000 records.  Elapsed time: 00:04:31s.  Time for last 1,000,000:    4s.  Last read position: chr12:57,232,231
+INFO	2025-09-05 11:07:02	AddOrReplaceReadGroups	Processed    56,000,000 records.  Elapsed time: 00:04:36s.  Time for last 1,000,000:    4s.  Last read position: chr12:104,457,054
+INFO	2025-09-05 11:07:07	AddOrReplaceReadGroups	Processed    57,000,000 records.  Elapsed time: 00:04:41s.  Time for last 1,000,000:    4s.  Last read position: chr12:120,576,751
+INFO	2025-09-05 11:07:12	AddOrReplaceReadGroups	Processed    58,000,000 records.  Elapsed time: 00:04:46s.  Time for last 1,000,000:    4s.  Last read position: chr13:30,460,693
+INFO	2025-09-05 11:07:16	AddOrReplaceReadGroups	Processed    59,000,000 records.  Elapsed time: 00:04:51s.  Time for last 1,000,000:    4s.  Last read position: chr13:100,625,667
+INFO	2025-09-05 11:07:21	AddOrReplaceReadGroups	Processed    60,000,000 records.  Elapsed time: 00:04:56s.  Time for last 1,000,000:    4s.  Last read position: chr14:58,257,808
+INFO	2025-09-05 11:07:26	AddOrReplaceReadGroups	Processed    61,000,000 records.  Elapsed time: 00:05:01s.  Time for last 1,000,000:    4s.  Last read position: chr14:103,558,457
+INFO	2025-09-05 11:07:31	AddOrReplaceReadGroups	Processed    62,000,000 records.  Elapsed time: 00:05:06s.  Time for last 1,000,000:    4s.  Last read position: chr15:44,715,524
+INFO	2025-09-05 11:07:36	AddOrReplaceReadGroups	Processed    63,000,000 records.  Elapsed time: 00:05:11s.  Time for last 1,000,000:    4s.  Last read position: chr15:66,502,740
+INFO	2025-09-05 11:07:42	AddOrReplaceReadGroups	Processed    64,000,000 records.  Elapsed time: 00:05:16s.  Time for last 1,000,000:    5s.  Last read position: chr15:82,539,998
+INFO	2025-09-05 11:07:47	AddOrReplaceReadGroups	Processed    65,000,000 records.  Elapsed time: 00:05:21s.  Time for last 1,000,000:    5s.  Last read position: chr16:2,766,253
+INFO	2025-09-05 11:07:52	AddOrReplaceReadGroups	Processed    66,000,000 records.  Elapsed time: 00:05:26s.  Time for last 1,000,000:    5s.  Last read position: chr16:31,039,650
+INFO	2025-09-05 11:07:57	AddOrReplaceReadGroups	Processed    67,000,000 records.  Elapsed time: 00:05:31s.  Time for last 1,000,000:    5s.  Last read position: chr16:88,700,776
+INFO	2025-09-05 11:08:02	AddOrReplaceReadGroups	Processed    68,000,000 records.  Elapsed time: 00:05:36s.  Time for last 1,000,000:    4s.  Last read position: chr17:7,907,631
+INFO	2025-09-05 11:08:07	AddOrReplaceReadGroups	Processed    69,000,000 records.  Elapsed time: 00:05:41s.  Time for last 1,000,000:    5s.  Last read position: chr17:36,499,530
+INFO	2025-09-05 11:08:12	AddOrReplaceReadGroups	Processed    70,000,000 records.  Elapsed time: 00:05:46s.  Time for last 1,000,000:    4s.  Last read position: chr17:44,194,022
+INFO	2025-09-05 11:08:17	AddOrReplaceReadGroups	Processed    71,000,000 records.  Elapsed time: 00:05:51s.  Time for last 1,000,000:    4s.  Last read position: chr17:59,243,940
+INFO	2025-09-05 11:08:22	AddOrReplaceReadGroups	Processed    72,000,000 records.  Elapsed time: 00:05:56s.  Time for last 1,000,000:    4s.  Last read position: chr17:78,975,968
+INFO	2025-09-05 11:08:27	AddOrReplaceReadGroups	Processed    73,000,000 records.  Elapsed time: 00:06:01s.  Time for last 1,000,000:    5s.  Last read position: chr18:13,067,890
+INFO	2025-09-05 11:08:32	AddOrReplaceReadGroups	Processed    74,000,000 records.  Elapsed time: 00:06:06s.  Time for last 1,000,000:    4s.  Last read position: chr19:1,857,679
+INFO	2025-09-05 11:08:37	AddOrReplaceReadGroups	Processed    75,000,000 records.  Elapsed time: 00:06:11s.  Time for last 1,000,000:    4s.  Last read position: chr19:10,116,884
+INFO	2025-09-05 11:08:42	AddOrReplaceReadGroups	Processed    76,000,000 records.  Elapsed time: 00:06:16s.  Time for last 1,000,000:    4s.  Last read position: chr19:16,102,462
+INFO	2025-09-05 11:08:47	AddOrReplaceReadGroups	Processed    77,000,000 records.  Elapsed time: 00:06:21s.  Time for last 1,000,000:    4s.  Last read position: chr19:38,729,580
+INFO	2025-09-05 11:08:52	AddOrReplaceReadGroups	Processed    78,000,000 records.  Elapsed time: 00:06:26s.  Time for last 1,000,000:    5s.  Last read position: chr19:47,754,803
+INFO	2025-09-05 11:08:57	AddOrReplaceReadGroups	Processed    79,000,000 records.  Elapsed time: 00:06:31s.  Time for last 1,000,000:    4s.  Last read position: chr19:54,205,710
+INFO	2025-09-05 11:09:02	AddOrReplaceReadGroups	Processed    80,000,000 records.  Elapsed time: 00:06:36s.  Time for last 1,000,000:    4s.  Last read position: chr20:17,941,890
+INFO	2025-09-05 11:09:07	AddOrReplaceReadGroups	Processed    81,000,000 records.  Elapsed time: 00:06:41s.  Time for last 1,000,000:    4s.  Last read position: chr20:38,922,864
+INFO	2025-09-05 11:09:12	AddOrReplaceReadGroups	Processed    82,000,000 records.  Elapsed time: 00:06:46s.  Time for last 1,000,000:    4s.  Last read position: chr21:31,668,390
+INFO	2025-09-05 11:09:17	AddOrReplaceReadGroups	Processed    83,000,000 records.  Elapsed time: 00:06:51s.  Time for last 1,000,000:    5s.  Last read position: chr21:44,806,138
+INFO	2025-09-05 11:09:22	AddOrReplaceReadGroups	Processed    84,000,000 records.  Elapsed time: 00:06:56s.  Time for last 1,000,000:    5s.  Last read position: chr22:36,512,483
+INFO	2025-09-05 11:09:27	AddOrReplaceReadGroups	Processed    85,000,000 records.  Elapsed time: 00:07:01s.  Time for last 1,000,000:    4s.  Last read position: chrX:7,049,465
+INFO	2025-09-05 11:09:32	AddOrReplaceReadGroups	Processed    86,000,000 records.  Elapsed time: 00:07:06s.  Time for last 1,000,000:    5s.  Last read position: chrX:101,391,028
+INFO	2025-09-05 11:09:37	AddOrReplaceReadGroups	Processed    87,000,000 records.  Elapsed time: 00:07:11s.  Time for last 1,000,000:    4s.  Last read position: chrM:855
+INFO	2025-09-05 11:09:41	AddOrReplaceReadGroups	Processed    88,000,000 records.  Elapsed time: 00:07:16s.  Time for last 1,000,000:    4s.  Last read position: chrM:5,741
+INFO	2025-09-05 11:09:45	AddOrReplaceReadGroups	Processed    89,000,000 records.  Elapsed time: 00:07:20s.  Time for last 1,000,000:    4s.  Last read position: chrM:8,392
+INFO	2025-09-05 11:09:50	AddOrReplaceReadGroups	Processed    90,000,000 records.  Elapsed time: 00:07:24s.  Time for last 1,000,000:    4s.  Last read position: chrM:13,148
+[Fri Sep 05 11:09:51 BST 2025] picard.sam.AddOrReplaceReadGroups done. Elapsed time: 7.44 minutes.
+Runtime.totalMemory()=2149580800
+Using GATK jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar defined in environment variable GATK_LOCAL_JAR
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar SplitNCigarReads -R /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/01__Reference_Genome/Gencode.v47.GRCh38.primary_assembly.U2AF1_masking.genome.fa --refactor-cigar-string -I 01_Variant_calling_pre_processing/H4.Aligned.sortedByCoord.uniq.RGAssigned.bam -O 01_Variant_calling_pre_processing/H4.Aligned.sortedByCoord.uniq.RGAssigned.HardClipped.bam
+11:09:53.811 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/ceph-fast/package/u22/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+11:09:53.849 INFO  SplitNCigarReads - ------------------------------------------------------------
+11:09:53.852 INFO  SplitNCigarReads - The Genome Analysis Toolkit (GATK) v4.4.0.0
+11:09:53.852 INFO  SplitNCigarReads - For support and documentation go to https://software.broadinstitute.org/gatk/
+11:09:53.852 INFO  SplitNCigarReads - Executing as kgurashi@imm-gn2 on Linux v6.8.0-65-generic amd64
+11:09:53.852 INFO  SplitNCigarReads - Java runtime: Java HotSpot(TM) 64-Bit Server VM v21.0.2+13-LTS-58
+11:09:53.852 INFO  SplitNCigarReads - Start Date/Time: 5 September 2025, 11:09:53 BST
+11:09:53.852 INFO  SplitNCigarReads - ------------------------------------------------------------
+11:09:53.852 INFO  SplitNCigarReads - ------------------------------------------------------------
+11:09:53.853 INFO  SplitNCigarReads - HTSJDK Version: 3.0.5
+11:09:53.853 INFO  SplitNCigarReads - Picard Version: 3.0.0
+11:09:53.853 INFO  SplitNCigarReads - Built for Spark Version: 3.3.1
+11:09:53.853 INFO  SplitNCigarReads - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+11:09:53.853 INFO  SplitNCigarReads - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+11:09:53.854 INFO  SplitNCigarReads - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+11:09:53.854 INFO  SplitNCigarReads - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+11:09:53.854 INFO  SplitNCigarReads - Deflater: IntelDeflater
+11:09:53.854 INFO  SplitNCigarReads - Inflater: IntelInflater
+11:09:53.854 INFO  SplitNCigarReads - GCS max retries/reopens: 20
+11:09:53.854 INFO  SplitNCigarReads - Requester pays: disabled
+11:09:53.854 INFO  SplitNCigarReads - Initializing engine
+11:09:54.085 INFO  SplitNCigarReads - Done initializing engine
+11:09:54.125 INFO  ProgressMeter - Starting traversal
+11:09:54.126 INFO  ProgressMeter -        Current Locus  Elapsed Minutes       Reads Processed     Reads/Minute
+11:10:04.137 INFO  ProgressMeter -         chr1:6026386              0.2                351000        2104737.2
+11:10:14.136 INFO  ProgressMeter -         chr1:8867196              0.3                735000        2203898.1
+11:10:24.141 INFO  ProgressMeter -        chr1:19232990              0.5               1253000        2504831.1
+11:10:34.145 INFO  ProgressMeter -        chr1:23693847              0.7               1644000        2464890.8
+11:10:44.148 INFO  ProgressMeter -        chr1:26779365              0.8               2099000        2517692.2
+11:10:54.174 INFO  ProgressMeter -        chr1:32228510              1.0               2671000        2668909.4
+11:11:04.181 INFO  ProgressMeter -        chr1:36291417              1.2               3080000        2637927.3
+11:11:14.185 INFO  ProgressMeter -        chr1:42696645              1.3               3618000        2711534.1
+11:11:24.205 INFO  ProgressMeter -        chr1:45615013              1.5               4225000        2814227.7
+11:11:34.211 INFO  ProgressMeter -        chr1:54200255              1.7               4687000        2809811.7
+11:11:44.211 INFO  ProgressMeter -        chr1:68475946              1.8               5155000        2809647.1
+11:11:54.256 INFO  ProgressMeter -        chr1:88834826              2.0               5579000        2786481.3
+11:12:04.278 INFO  ProgressMeter -       chr1:110406318              2.2               6164000        2841622.4
+11:12:14.287 INFO  ProgressMeter -       chr1:120168931              2.3               6616000        2832171.6
+11:12:24.304 INFO  ProgressMeter -       chr1:151263995              2.5               7005000        2798697.5
+11:12:34.307 INFO  ProgressMeter -       chr1:154601602              2.7               7449000        2790218.6
+11:12:44.312 INFO  ProgressMeter -       chr1:159016598              2.8               7926000        2794370.8
+11:12:54.317 INFO  ProgressMeter -       chr1:167421933              3.0               8462000        2817676.8
+11:13:04.320 INFO  ProgressMeter -       chr1:181057045              3.2               8795000        2774535.5
+11:13:14.344 INFO  ProgressMeter -       chr1:203721314              3.3               9315000        2791457.3
+11:13:24.354 INFO  ProgressMeter -       chr1:220007260              3.5               9700000        2768422.9
+11:13:34.469 INFO  ProgressMeter -       chr1:228457657              3.7              10072000        2742645.5
+11:13:44.481 INFO  ProgressMeter -       chr1:246633949              3.8              10538000        2744806.9
+11:13:54.484 INFO  ProgressMeter -        chr2:12266720              4.0              11047000        2757636.5
+11:14:04.497 INFO  ProgressMeter -        chr2:33563419              4.2              11619000        2784439.0
+11:14:14.512 INFO  ProgressMeter -        chr2:47818795              4.3              11999000        2764895.2
+11:14:24.514 INFO  ProgressMeter -        chr2:68179382              4.5              12523000        2778895.5
+11:14:34.518 INFO  ProgressMeter -        chr2:74214564              4.7              13007000        2783317.6
+11:14:44.537 INFO  ProgressMeter -        chr2:96288675              4.8              13448000        2778416.7
+11:14:54.536 INFO  ProgressMeter -       chr2:108685235              5.0              13803000        2756832.3
+11:15:04.544 INFO  ProgressMeter -       chr2:128192267              5.2              14225000        2749527.2
+11:15:14.568 INFO  ProgressMeter -       chr2:169614704              5.3              14643000        2741775.4
+11:15:24.576 INFO  ProgressMeter -       chr2:177223256              5.5              15021000        2727371.8
+11:15:34.581 INFO  ProgressMeter -       chr2:190516377              5.7              15365000        2707846.9
+11:15:44.584 INFO  ProgressMeter -       chr2:205072266              5.8              15839000        2711716.4
+11:15:54.629 INFO  ProgressMeter -       chr2:218280098              6.0              16214000        2698562.8
+11:16:04.654 INFO  ProgressMeter -       chr2:231456106              6.2              16584000        2685472.3
+11:16:14.672 INFO  ProgressMeter -       chr2:237749215              6.3              17065000        2690614.8
+11:16:24.722 INFO  ProgressMeter -        chr3:10065467              6.5              17411000        2674535.0
+11:16:34.740 INFO  ProgressMeter -        chr3:23918444              6.7              17765000        2660665.9
+11:16:44.742 INFO  ProgressMeter -        chr3:39408652              6.8              18133000        2649635.3
+11:16:54.750 INFO  ProgressMeter -        chr3:47636132              7.0              18553000        2646496.6
+11:17:04.753 INFO  ProgressMeter -        chr3:49968174              7.2              18941000        2639088.2
+11:17:14.766 INFO  ProgressMeter -        chr3:52704661              7.3              19287000        2626237.4
+11:17:24.802 INFO  ProgressMeter -       chr3:100339843              7.5              19628000        2613146.9
+11:17:34.807 INFO  ProgressMeter -       chr3:122409742              7.7              19973000        2601322.8
+11:17:44.818 INFO  ProgressMeter -       chr3:131469755              7.8              20459000        2607953.0
+11:17:54.898 INFO  ProgressMeter -       chr3:156705433              8.0              21055000        2627648.9
+11:18:04.901 INFO  ProgressMeter -       chr3:184014327              8.2              21482000        2626295.1
+11:18:14.928 INFO  ProgressMeter -       chr3:195867012              8.3              21890000        2622593.4
+11:18:24.940 INFO  ProgressMeter -         chr4:2514843              8.5              22290000        2618174.1
+11:18:35.029 INFO  ProgressMeter -        chr4:39458689              8.7              22716000        2616533.2
+11:18:45.033 INFO  ProgressMeter -        chr4:75782744              8.8              23200000        2621933.1
+11:18:55.033 INFO  ProgressMeter -        chr4:98891276              9.0              23590000        2616716.0
+11:19:05.048 INFO  ProgressMeter -       chr4:143545998              9.2              24026000        2616631.8
+11:19:15.049 INFO  ProgressMeter -       chr4:174306666              9.3              24385000        2608379.4
+11:19:25.070 INFO  ProgressMeter -        chr5:32173981              9.5              24853000        2611779.8
+11:19:35.076 INFO  ProgressMeter -        chr5:57262819              9.7              25250000        2607797.6
+11:19:45.090 INFO  ProgressMeter -        chr5:86618083              9.8              25726000        2611940.2
+11:19:55.116 INFO  ProgressMeter -       chr5:132296450             10.0              26112000        2606898.6
+11:20:05.116 INFO  ProgressMeter -       chr5:138559987             10.2              26601000        2612252.2
+11:20:15.119 INFO  ProgressMeter -       chr5:146114212             10.3              27085000        2616941.9
+11:20:25.136 INFO  ProgressMeter -       chr5:154814601             10.5              27478000        2612767.8
+11:20:35.141 INFO  ProgressMeter -       chr5:171392963             10.7              27849000        2606713.7
+11:20:45.159 INFO  ProgressMeter -       chr5:179527934             10.9              28252000        2603743.0
+11:20:55.175 INFO  ProgressMeter -         chr6:7861499             11.0              28756000        2610033.4
+11:21:05.184 INFO  ProgressMeter -        chr6:28167439             11.2              29082000        2600252.1
+11:21:15.268 INFO  ProgressMeter -        chr6:30724861             11.4              29461000        2595145.5
+11:21:25.267 INFO  ProgressMeter -        chr6:32185875             11.5              29975000        2602218.7
+11:21:35.272 INFO  ProgressMeter -        chr6:34417498             11.7              30464000        2606932.1
+11:21:45.280 INFO  ProgressMeter -        chr6:41935971             11.9              30957000        2611843.0
+11:21:55.349 INFO  ProgressMeter -        chr6:52282067             12.0              31585000        2627620.0
+11:22:05.350 INFO  ProgressMeter -        chr6:73518497             12.2              32148000        2637878.4
+11:22:15.363 INFO  ProgressMeter -        chr6:75886945             12.4              32625000        2640855.8
+11:22:25.364 INFO  ProgressMeter -       chr6:109382288             12.5              33089000        2642761.2
+11:22:35.384 INFO  ProgressMeter -       chr6:132814601             12.7              33391000        2631775.3
+11:22:45.394 INFO  ProgressMeter -       chr6:149074131             12.9              33740000        2624768.6
+11:22:55.394 INFO  ProgressMeter -          chr7:892377             13.0              34093000        2618282.1
+11:23:05.402 INFO  ProgressMeter -         chr7:6650638             13.2              34621000        2625202.8
+11:23:15.440 INFO  ProgressMeter -        chr7:37950015             13.4              35121000        2629758.9
+11:23:25.441 INFO  ProgressMeter -        chr7:66988310             13.5              35543000        2628547.5
+11:23:35.453 INFO  ProgressMeter -        chr7:99395283             13.7              35945000        2625875.7
+11:23:45.458 INFO  ProgressMeter -       chr7:112469433             13.9              36303000        2620108.5
+11:23:55.458 INFO  ProgressMeter -       chr7:139022243             14.0              36616000        2611287.8
+11:24:05.485 INFO  ProgressMeter -       chr7:157416091             14.2              36931000        2602735.9
+11:24:15.488 INFO  ProgressMeter -        chr8:31091884             14.4              37522000        2613674.6
+11:24:25.493 INFO  ProgressMeter -        chr8:56073127             14.5              38073000        2621604.9
+11:24:35.499 INFO  ProgressMeter -        chr8:73291893             14.7              38415000        2615127.3
+11:24:45.505 INFO  ProgressMeter -        chr8:97775882             14.9              38846000        2614780.0
+11:24:55.510 INFO  ProgressMeter -       chr8:100721721             15.0              39312000        2616778.9
+11:25:05.529 INFO  ProgressMeter -       chr8:124539254             15.2              39862000        2624220.7
+11:25:15.566 INFO  ProgressMeter -       chr8:143580711             15.4              40248000        2620770.3
+11:25:25.582 INFO  ProgressMeter -       chr8:144791361             15.5              40602000        2615389.2
+11:25:35.594 INFO  ProgressMeter -        chr9:13105778             15.7              40982000        2611796.3
+11:25:45.622 INFO  ProgressMeter -        chr9:19376642             15.9              41344000        2607094.5
+11:25:55.714 INFO  ProgressMeter -        chr9:35704163             16.0              41757000        2605505.3
+11:26:05.717 INFO  ProgressMeter -        chr9:89325975             16.2              42123000        2601282.4
+11:26:15.757 INFO  ProgressMeter -       chr9:114597701             16.4              42522000        2599064.8
+11:26:25.770 INFO  ProgressMeter -       chr9:127450742             16.5              42856000        2593030.0
+11:26:35.780 INFO  ProgressMeter -       chr9:132402641             16.7              43180000        2586524.5
+11:26:45.781 INFO  ProgressMeter -       chr9:137178779             16.9              43544000        2582543.0
+11:26:55.796 INFO  ProgressMeter -       chr10:15771383             17.0              44014000        2584826.8
+11:27:05.807 INFO  ProgressMeter -       chr10:27158642             17.2              44363000        2580044.2
+11:27:15.818 INFO  ProgressMeter -       chr10:68755051             17.4              44728000        2576270.1
+11:27:25.841 INFO  ProgressMeter -       chr10:84141527             17.5              45164000        2576591.6
+11:27:35.857 INFO  ProgressMeter -      chr10:102398807             17.7              45709000        2583083.7
+11:27:45.875 INFO  ProgressMeter -      chr10:124484159             17.9              46125000        2582227.7
+11:27:55.886 INFO  ProgressMeter -        chr11:6498830             18.0              46625000        2586063.5
+11:28:05.887 INFO  ProgressMeter -       chr11:17075592             18.2              46993000        2582598.2
+11:28:15.899 INFO  ProgressMeter -       chr11:46375863             18.4              47385000        2580479.4
+11:28:25.914 INFO  ProgressMeter -       chr11:62571583             18.5              47969000        2588751.3
+11:28:35.914 INFO  ProgressMeter -       chr11:64769975             18.7              48416000        2589580.2
+11:28:45.919 INFO  ProgressMeter -       chr11:66639786             18.9              48933000        2594098.6
+11:28:55.928 INFO  ProgressMeter -       chr11:75283446             19.0              49377000        2594688.0
+11:29:05.943 INFO  ProgressMeter -       chr11:86245337             19.2              49712000        2589580.3
+11:29:15.951 INFO  ProgressMeter -      chr11:112084113             19.4              50037000        2584055.3
+11:29:25.954 INFO  ProgressMeter -      chr11:119101647             19.5              50444000        2582836.4
+11:29:35.959 INFO  ProgressMeter -      chr11:126271562             19.7              51024000        2590416.8
+11:29:45.967 INFO  ProgressMeter -        chr12:6391441             19.9              51547000        2594996.0
+11:29:55.969 INFO  ProgressMeter -        chr12:6869174             20.0              52049000        2598459.2
+11:30:05.973 INFO  ProgressMeter -       chr12:14947885             20.2              52434000        2596070.3
+11:30:15.996 INFO  ProgressMeter -       chr12:42313926             20.4              53005000        2602813.7
+11:30:25.997 INFO  ProgressMeter -       chr12:49129648             20.5              53445000        2603113.5
+11:30:36.003 INFO  ProgressMeter -       chr12:53446019             20.7              53883000        2603303.4
+11:30:46.021 INFO  ProgressMeter -       chr12:54962516             20.9              54362000        2605426.2
+11:30:56.026 INFO  ProgressMeter -       chr12:56640037             21.0              54780000        2604643.8
+11:31:06.026 INFO  ProgressMeter -       chr12:66123727             21.2              55214000        2604638.7
+11:31:16.047 INFO  ProgressMeter -       chr12:79832490             21.4              55579000        2601363.6
+11:31:26.057 INFO  ProgressMeter -      chr12:103951629             21.5              55970000        2599366.8
+11:31:36.056 INFO  ProgressMeter -      chr12:112406872             21.7              56434000        2600785.0
+11:31:46.067 INFO  ProgressMeter -      chr12:120461026             21.9              56946000        2604354.9
+11:31:56.071 INFO  ProgressMeter -      chr12:123430546             22.0              57277000        2599671.4
+11:32:06.130 INFO  ProgressMeter -       chr13:26685948             22.2              57818000        2604408.5
+11:32:16.137 INFO  ProgressMeter -       chr13:45338764             22.4              58360000        2609218.6
+11:32:26.138 INFO  ProgressMeter -       chr13:79342680             22.5              58790000        2609000.5
+11:32:36.140 INFO  ProgressMeter -      chr13:113340219             22.7              59155000        2605920.4
+11:32:46.151 INFO  ProgressMeter -       chr14:24265483             22.9              59608000        2606716.3
+11:32:56.160 INFO  ProgressMeter -       chr14:55189081             23.0              59951000        2602730.9
+11:33:06.163 INFO  ProgressMeter -       chr14:73712307             23.2              60294000        2598810.2
+11:33:16.169 INFO  ProgressMeter -       chr14:99492633             23.4              60705000        2597851.8
+11:33:26.179 INFO  ProgressMeter -       chr15:20439357             23.5              61097000        2596092.4
+11:33:36.214 INFO  ProgressMeter -       chr15:40206349             23.7              61462000        2593172.9
+11:33:46.238 INFO  ProgressMeter -       chr15:43746664             23.9              61811000        2589645.6
+11:33:56.243 INFO  ProgressMeter -       chr15:55327539             24.0              62358000        2594437.6
+11:34:06.245 INFO  ProgressMeter -       chr15:66501871             24.2              62970000        2601852.9
+11:34:16.254 INFO  ProgressMeter -       chr15:72752882             24.4              63434000        2603082.6
+11:34:26.360 INFO  ProgressMeter -       chr15:82536817             24.5              63938000        2605754.2
+11:34:36.371 INFO  ProgressMeter -       chr15:90954931             24.7              64395000        2606654.1
+11:34:46.478 INFO  ProgressMeter -        chr16:2006546             24.9              64871000        2608138.0
+11:34:56.482 INFO  ProgressMeter -       chr16:18795525             25.0              65407000        2612177.1
+11:35:06.506 INFO  ProgressMeter -       chr16:30069543             25.2              65842000        2612121.3
+11:35:16.613 INFO  ProgressMeter -       chr16:57063635             25.4              66263000        2611373.8
+11:35:26.619 INFO  ProgressMeter -       chr16:74391583             25.5              66718000        2612135.9
+11:35:36.622 INFO  ProgressMeter -       chr16:89646550             25.7              67175000        2612972.7
+11:35:46.637 INFO  ProgressMeter -        chr17:7315017             25.9              67806000        2620503.2
+11:35:56.740 INFO  ProgressMeter -       chr17:16080053             26.0              68170000        2617537.0
+11:36:06.749 INFO  ProgressMeter -       chr17:28683654             26.2              68543000        2615108.6
+11:36:16.751 INFO  ProgressMeter -       chr17:38734873             26.4              69105000        2619887.8
+11:36:26.777 INFO  ProgressMeter -       chr17:42221664             26.5              69702000        2625887.7
+11:36:36.777 INFO  ProgressMeter -       chr17:45640214             26.7              70224000        2629044.0
+11:36:46.780 INFO  ProgressMeter -       chr17:50752106             26.9              70708000        2630745.7
+11:36:56.791 INFO  ProgressMeter -       chr17:63488985             27.0              71137000        2630376.6
+11:37:06.812 INFO  ProgressMeter -       chr17:75039223             27.2              71571000        2630182.8
+11:37:16.823 INFO  ProgressMeter -       chr17:78174299             27.4              71950000        2627996.9
+11:37:26.827 INFO  ProgressMeter -       chr17:81868941             27.5              72456000        2630457.7
+11:37:36.834 INFO  ProgressMeter -        chr18:9936158             27.7              72935000        2631911.3
+11:37:46.841 INFO  ProgressMeter -       chr18:46087365             27.9              73277000        2628435.0
+11:37:56.841 INFO  ProgressMeter -         chr19:799419             28.0              73744000        2629464.9
+11:38:06.859 INFO  ProgressMeter -        chr19:3981381             28.2              74354000        2635524.9
+11:38:16.868 INFO  ProgressMeter -        chr19:8321521             28.4              74804000        2635889.6
+11:38:26.971 INFO  ProgressMeter -       chr19:11060053             28.5              75418000        2641850.3
+11:38:36.994 INFO  ProgressMeter -       chr19:14700462             28.7              75892000        2642989.9
+11:38:47.011 INFO  ProgressMeter -       chr19:18537599             28.9              76338000        2643154.4
+11:38:57.040 INFO  ProgressMeter -       chr19:35163406             29.0              76779000        2643125.2
+11:39:07.058 INFO  ProgressMeter -       chr19:39433717             29.2              77172000        2641471.5
+11:39:17.161 INFO  ProgressMeter -       chr19:44900846             29.4              77649000        2642568.1
+11:39:27.180 INFO  ProgressMeter -       chr19:48231674             29.6              78027000        2640428.7
+11:39:37.192 INFO  ProgressMeter -       chr19:49497289             29.7              78574000        2644007.6
+11:39:47.195 INFO  ProgressMeter -       chr19:54993238             29.9              79068000        2645787.8
+11:39:57.211 INFO  ProgressMeter -       chr19:58393128             30.1              79429000        2643104.8
+11:40:07.212 INFO  ProgressMeter -       chr20:16740385             30.2              79974000        2646559.5
+11:40:17.221 INFO  ProgressMeter -       chr20:34105441             30.4              80525000        2650163.6
+11:40:27.223 INFO  ProgressMeter -       chr20:44885875             30.6              81088000        2654131.2
+11:40:37.223 INFO  ProgressMeter -       chr20:63961350             30.7              81629000        2657342.5
+11:40:47.229 INFO  ProgressMeter -       chr21:33504115             30.9              82129000        2659183.0
+11:40:57.230 INFO  ProgressMeter -       chr21:39346426             31.1              82628000        2660980.1
+11:41:07.242 INFO  ProgressMeter -       chr21:46265497             31.2              83155000        2663636.4
+11:41:17.256 INFO  ProgressMeter -       chr22:24557766             31.4              83530000        2661421.5
+11:41:27.266 INFO  ProgressMeter -       chr22:37231313             31.6              84060000        2664145.3
+11:41:37.274 INFO  ProgressMeter -       chr22:41325592             31.7              84617000        2667697.2
+11:41:47.285 INFO  ProgressMeter -        chrX:24055664             31.9              85156000        2670641.9
+11:41:57.296 INFO  ProgressMeter -        chrX:65731853             32.1              85594000        2670403.6
+11:42:07.310 INFO  ProgressMeter -       chrX:103678592             32.2              86084000        2671780.2
+11:42:17.313 INFO  ProgressMeter -       chrX:154357255             32.4              86612000        2674328.3
+11:42:27.318 INFO  ProgressMeter -            chrM:2635             32.6              87518000        2688460.7
+11:42:37.416 INFO  ProgressMeter -            chrM:7994             32.7              88927000        2717693.3
+11:42:46.181 WARN  IntelInflater - Zero Bytes Written : 0
+11:42:46.186 INFO  SplitNCigarReads - 0 read(s) filtered by: AllowAllReadsReadFilter 
+
+11:42:46.186 INFO  OverhangFixingManager - Overhang Fixing Manager saved 225585 reads in the first pass
+11:42:46.190 INFO  SplitNCigarReads - Starting traversal pass 2
+11:42:47.429 INFO  ProgressMeter -         chr1:1258268             32.9              90401000        2748721.3
+11:42:59.042 INFO  ProgressMeter -         chr1:6186787             33.1              90718000        2742223.2
+11:43:09.047 INFO  ProgressMeter -         chr1:8867138             33.2              91037000        2738063.3
+11:43:19.101 INFO  ProgressMeter -        chr1:16573157             33.4              91418000        2735734.9
+11:43:29.130 INFO  ProgressMeter -        chr1:20742848             33.6              91666000        2729503.3
+11:43:39.131 INFO  ProgressMeter -        chr1:23969184             33.8              92083000        2728378.4
+11:43:49.507 INFO  ProgressMeter -        chr1:27838829             33.9              92513000        2727145.4
+11:43:59.784 INFO  ProgressMeter -        chr1:32222579             34.1              92970000        2726850.1
+11:44:09.794 INFO  ProgressMeter -        chr1:37568310             34.3              93451000        2727609.7
+11:44:19.803 INFO  ProgressMeter -        chr1:41009577             34.4              93810000        2724821.0
+11:44:29.812 INFO  ProgressMeter -        chr1:43978021             34.6              94252000        2724459.6
+11:44:41.212 INFO  ProgressMeter -        chr1:46309103             34.8              94629000        2720415.0
+11:44:51.219 INFO  ProgressMeter -        chr1:54401905             35.0              95032000        2718963.8
+11:45:01.234 INFO  ProgressMeter -        chr1:67424245             35.1              95401000        2716548.0
+11:45:11.475 INFO  ProgressMeter -        chr1:86747676             35.3              95837000        2715763.9
+11:45:21.485 INFO  ProgressMeter -       chr1:100235497             35.5              96252000        2714691.2
+11:45:31.498 INFO  ProgressMeter -       chr1:111461081             35.6              96526000        2709665.3
+11:45:41.570 INFO  ProgressMeter -       chr1:117959909             35.8              96881000        2706873.8
+11:45:51.826 INFO  ProgressMeter -       chr1:150966281             36.0              97249000        2704240.6
+11:46:01.913 INFO  ProgressMeter -       chr1:153991209             36.1              97589000        2701068.0
+11:46:11.984 INFO  ProgressMeter -       chr1:156114785             36.3              97995000        2699762.8
+11:46:22.129 INFO  ProgressMeter -       chr1:159918227             36.5              98370000        2697528.3
+11:46:32.760 INFO  ProgressMeter -       chr1:169593611             36.6              98828000        2696983.7
+11:46:42.761 INFO  ProgressMeter -       chr1:182586405             36.8              99166000        2693954.7
+11:46:52.763 INFO  ProgressMeter -       chr1:202945087             37.0              99606000        2693707.9
+11:47:02.769 INFO  ProgressMeter -       chr1:220034936             37.1             100023000        2692840.4
+11:47:12.906 INFO  ProgressMeter -       chr1:230279435             37.3             100434000        2691662.4
+11:47:22.923 INFO  ProgressMeter -       chr1:246766131             37.5             100868000        2691252.3
+11:47:32.927 INFO  ProgressMeter -        chr2:15276995             37.6             101375000        2692800.3
+11:47:43.943 INFO  ProgressMeter -        chr2:27375726             37.8             101719000        2688824.7
+11:47:53.943 INFO  ProgressMeter -        chr2:39056756             38.0             102111000        2687347.3
+11:48:03.946 INFO  ProgressMeter -        chr2:55232704             38.2             102420000        2683704.4
+11:48:13.971 INFO  ProgressMeter -        chr2:68047585             38.3             102820000        2682441.6
+11:48:23.982 INFO  ProgressMeter -        chr2:73250316             38.5             103213000        2681024.3
+11:48:34.611 INFO  ProgressMeter -        chr2:86479293             38.7             103635000        2679655.3
+11:48:44.793 INFO  ProgressMeter -       chr2:105343009             38.8             104045000        2678503.6
+11:48:54.794 INFO  ProgressMeter -       chr2:127387814             39.0             104481000        2678235.4
+11:49:05.930 INFO  ProgressMeter -       chr2:161308490             39.2             104891000        2676013.8
+11:49:16.942 INFO  ProgressMeter -       chr2:175177690             39.4             105220000        2671896.6
+11:49:27.527 INFO  ProgressMeter -       chr2:182930704             39.6             105545000        2668196.4
+11:49:37.951 INFO  ProgressMeter -       chr2:197497150             39.7             105923000        2666043.0
+11:49:47.977 INFO  ProgressMeter -       chr2:216116758             39.9             106282000        2663875.1
+11:49:58.047 INFO  ProgressMeter -       chr2:219251700             40.1             106660000        2662150.7
+11:50:08.067 INFO  ProgressMeter -       chr2:231460861             40.2             106995000        2659427.1
+11:50:18.070 INFO  ProgressMeter -       chr2:233130633             40.4             107302000        2656052.6
+11:50:28.081 INFO  ProgressMeter -         chr3:9780053             40.6             107668000        2654150.4
+11:50:38.097 INFO  ProgressMeter -        chr3:16378045             40.7             108005000        2651545.4
+11:50:48.176 INFO  ProgressMeter -        chr3:37014501             40.9             108325000        2648480.1
+11:50:58.181 INFO  ProgressMeter -        chr3:40461661             41.1             108588000        2644129.3
+11:51:08.185 INFO  ProgressMeter -        chr3:48985023             41.2             109011000        2643696.0
+11:51:18.193 INFO  ProgressMeter -        chr3:51396097             41.4             109376000        2641861.1
+11:51:28.193 INFO  ProgressMeter -        chr3:53285585             41.6             109667000        2638269.1
+11:51:38.209 INFO  ProgressMeter -       chr3:108057542             41.7             110082000        2637660.2
+11:51:48.342 INFO  ProgressMeter -       chr3:128067040             41.9             110444000        2635668.5
+11:51:58.661 INFO  ProgressMeter -       chr3:133834636             42.1             110865000        2634902.1
+11:52:08.661 INFO  ProgressMeter -       chr3:150583255             42.2             111196000        2632340.8
+11:52:18.681 INFO  ProgressMeter -       chr3:169993044             42.4             111557000        2630487.5
+11:52:28.683 INFO  ProgressMeter -       chr3:184332010             42.6             111945000        2629301.3
+11:52:38.695 INFO  ProgressMeter -       chr3:196577684             42.7             112290000        2627108.1
+11:52:48.841 INFO  ProgressMeter -         chr4:5014642             42.9             112690000        2626077.1
+11:52:59.036 INFO  ProgressMeter -        chr4:41954090             43.1             113075000        2624657.2
+11:53:09.410 INFO  ProgressMeter -        chr4:75971438             43.3             113523000        2624522.0
+11:53:19.414 INFO  ProgressMeter -        chr4:99948356             43.4             113936000        2623955.6
+11:53:29.435 INFO  ProgressMeter -       chr4:143997606             43.6             114352000        2623445.3
+11:53:39.437 INFO  ProgressMeter -       chr4:184763253             43.8             114818000        2624100.5
+11:53:49.443 INFO  ProgressMeter -        chr5:32603447             43.9             115209000        2623039.3
+11:53:59.457 INFO  ProgressMeter -        chr5:60864105             44.1             115577000        2621456.4
+11:54:10.054 INFO  ProgressMeter -        chr5:82276185             44.3             115980000        2620101.1
+11:54:20.070 INFO  ProgressMeter -       chr5:131162365             44.4             116396000        2619619.9
+11:54:30.197 INFO  ProgressMeter -       chr5:138556078             44.6             116892000        2620827.3
+11:54:40.218 INFO  ProgressMeter -       chr5:141582318             44.8             117307000        2620319.8
+11:54:50.221 INFO  ProgressMeter -       chr5:150446920             44.9             117586000        2616807.9
+11:55:00.222 INFO  ProgressMeter -       chr5:170081950             45.1             118007000        2616470.4
+11:55:10.225 INFO  ProgressMeter -       chr5:177067963             45.3             118355000        2614521.8
+11:55:20.246 INFO  ProgressMeter -       chr5:179977670             45.4             118774000        2614132.9
+11:55:30.319 INFO  ProgressMeter -        chr6:13361351             45.6             119124000        2612184.2
+11:55:40.335 INFO  ProgressMeter -        chr6:30161619             45.8             119466000        2610129.1
+11:55:50.337 INFO  ProgressMeter -        chr6:31634244             45.9             120010000        2612499.6
+11:56:00.343 INFO  ProgressMeter -        chr6:33069230             46.1             120409000        2611704.0
+11:56:10.345 INFO  ProgressMeter -        chr6:34606693             46.3             120842000        2611652.8
+11:56:20.356 INFO  ProgressMeter -        chr6:41099167             46.4             121216000        2610323.8
+11:56:30.533 INFO  ProgressMeter -        chr6:44250103             46.6             121566000        2608332.8
+11:56:40.549 INFO  ProgressMeter -        chr6:57182078             46.8             121995000        2608196.5
+11:56:50.559 INFO  ProgressMeter -        chr6:73518499             46.9             122463000        2608895.7
+11:57:00.567 INFO  ProgressMeter -        chr6:73519480             47.1             122801000        2606833.1
+11:57:10.733 INFO  ProgressMeter -        chr6:99414672             47.3             123223000        2606416.8
+11:57:20.733 INFO  ProgressMeter -       chr6:127289298             47.4             123646000        2606176.4
+11:57:30.740 INFO  ProgressMeter -       chr6:145625608             47.6             124005000        2604587.1
+11:57:41.543 INFO  ProgressMeter -          chr7:584533             47.8             124398000        2602997.8
+11:57:51.781 INFO  ProgressMeter -         chr7:5529362             48.0             124831000        2602765.1
+11:58:01.785 INFO  ProgressMeter -        chr7:26196587             48.1             125177000        2600937.3
+11:58:11.943 INFO  ProgressMeter -        chr7:44799758             48.3             125595000        2600475.7
+11:58:21.945 INFO  ProgressMeter -        chr7:74700270             48.5             125960000        2599062.3
+11:58:32.624 INFO  ProgressMeter -       chr7:100099282             48.6             126335000        2597260.6
+11:58:43.392 INFO  ProgressMeter -       chr7:117810982             48.8             126671000        2594595.4
+11:58:53.429 INFO  ProgressMeter -       chr7:141738405             49.0             127009000        2592635.1
+11:59:03.438 INFO  ProgressMeter -        chr8:13085002             49.2             127352000        2590814.4
+11:59:13.444 INFO  ProgressMeter -        chr8:28753260             49.3             127772000        2590570.7
+11:59:23.446 INFO  ProgressMeter -        chr8:47970020             49.5             128208000        2590653.8
+11:59:33.456 INFO  ProgressMeter -        chr8:58585921             49.7             128498000        2587789.9
+11:59:43.476 INFO  ProgressMeter -        chr8:85137533             49.8             128884000        2586863.4
+11:59:54.130 INFO  ProgressMeter -        chr8:97851918             50.0             129192000        2583836.6
+12:00:04.134 INFO  ProgressMeter -       chr8:100717827             50.2             129565000        2582684.2
+12:00:14.145 INFO  ProgressMeter -       chr8:116726030             50.3             129973000        2582228.8
+12:00:24.164 INFO  ProgressMeter -       chr8:129849358             50.5             130385000        2581848.8
+12:00:34.180 INFO  ProgressMeter -       chr8:143824312             50.7             130627000        2578118.7
+12:00:45.343 INFO  ProgressMeter -           chr9:21097             50.9             130982000        2575667.3
+12:00:55.350 INFO  ProgressMeter -        chr9:15486008             51.0             131495000        2577302.4
+12:01:05.356 INFO  ProgressMeter -        chr9:33029927             51.2             131912000        2577052.2
+12:01:16.495 INFO  ProgressMeter -        chr9:83677874             51.4             132316000        2575603.4
+12:01:26.500 INFO  ProgressMeter -        chr9:98734058             51.5             132634000        2573440.3
+12:01:36.501 INFO  ProgressMeter -       chr9:124857896             51.7             133001000        2572242.2
+12:01:46.507 INFO  ProgressMeter -       chr9:129142466             51.9             133384000        2571356.1
+12:01:56.534 INFO  ProgressMeter -       chr9:136402030             52.0             133732000        2569785.9
+12:02:07.493 INFO  ProgressMeter -       chr10:11270694             52.2             134153000        2568859.6
+12:02:17.495 INFO  ProgressMeter -       chr10:22567851             52.4             134604000        2569295.1
+12:02:27.763 INFO  ProgressMeter -       chr10:59791722             52.6             134966000        2567817.0
+12:02:37.768 INFO  ProgressMeter -       chr10:73746906             52.7             135267000        2565404.1
+12:02:47.780 INFO  ProgressMeter -       chr10:97369509             52.9             135728000        2566027.2
+12:02:58.296 INFO  ProgressMeter -      chr10:104263015             53.1             136129000        2565108.0
+12:03:08.302 INFO  ProgressMeter -         chr11:581575             53.2             136637000        2566615.0
+12:03:18.332 INFO  ProgressMeter -        chr11:6456713             53.4             136931000        2564086.1
+12:03:28.334 INFO  ProgressMeter -       chr11:17077174             53.6             137311000        2563200.6
+12:03:39.396 INFO  ProgressMeter -       chr11:46379225             53.8             137699000        2561627.4
+12:03:50.106 INFO  ProgressMeter -       chr11:60898612             53.9             138020000        2559101.1
+12:04:00.111 INFO  ProgressMeter -       chr11:63631136             54.1             138467000        2559475.8
+12:04:10.845 INFO  ProgressMeter -       chr11:65425022             54.3             138900000        2559017.2
+12:04:20.884 INFO  ProgressMeter -       chr11:67611170             54.4             139367000        2559730.5
+12:04:30.893 INFO  ProgressMeter -       chr11:75400759             54.6             139726000        2558485.2
+12:04:40.898 INFO  ProgressMeter -       chr11:88309223             54.8             140063000        2556849.1
+12:04:51.030 INFO  ProgressMeter -      chr11:116786988             54.9             140422000        2555524.8
+12:05:01.051 INFO  ProgressMeter -      chr11:119091514             55.1             140733000        2553423.5
+12:05:11.266 INFO  ProgressMeter -      chr11:125583802             55.3             141235000        2554640.4
+12:05:21.278 INFO  ProgressMeter -         chr12:878316             55.5             141656000        2554545.1
+12:05:31.285 INFO  ProgressMeter -        chr12:6536773             55.6             141994000        2552962.0
+12:05:41.296 INFO  ProgressMeter -        chr12:6869765             55.8             142377000        2552191.9
+12:05:51.298 INFO  ProgressMeter -       chr12:15899963             56.0             142803000        2552201.7
+12:06:01.885 INFO  ProgressMeter -       chr12:30751085             56.1             143232000        2551821.6
+12:06:11.961 INFO  ProgressMeter -       chr12:49128234             56.3             143674000        2552060.7
+12:06:22.006 INFO  ProgressMeter -       chr12:53034027             56.5             144062000        2551366.2
+12:06:32.967 INFO  ProgressMeter -       chr12:54282178             56.6             144465000        2550251.7
+12:06:42.974 INFO  ProgressMeter -       chr12:56117539             56.8             144872000        2549928.9
+12:06:53.037 INFO  ProgressMeter -       chr12:56713675             57.0             145256000        2549162.6
+12:07:03.559 INFO  ProgressMeter -       chr12:68710059             57.2             145612000        2547569.8
+12:07:13.566 INFO  ProgressMeter -       chr12:95504158             57.3             145998000        2546892.1
+12:07:23.582 INFO  ProgressMeter -      chr12:106956935             57.5             146347000        2545566.6
+12:07:33.589 INFO  ProgressMeter -      chr12:112405963             57.7             146710000        2544499.0
+12:07:43.708 INFO  ProgressMeter -      chr12:120198658             57.8             147096000        2543753.8
+12:07:53.890 INFO  ProgressMeter -      chr12:122753727             58.0             147471000        2542775.9
+12:08:03.980 INFO  ProgressMeter -      chr12:133012019             58.2             147919000        2543126.4
+12:08:13.986 INFO  ProgressMeter -       chr13:27553437             58.3             148248000        2541495.9
+12:08:24.765 INFO  ProgressMeter -       chr13:45338746             58.5             148669000        2540887.9
+12:08:34.774 INFO  ProgressMeter -       chr13:77156057             58.7             149077000        2540617.5
+12:08:44.782 INFO  ProgressMeter -      chr13:113243068             58.8             149443000        2539635.7
+12:08:55.726 INFO  ProgressMeter -       chr14:24268409             59.0             149921000        2539885.9
+12:09:05.742 INFO  ProgressMeter -       chr14:53323354             59.2             150221000        2537791.2
+12:09:16.150 INFO  ProgressMeter -       chr14:69769059             59.4             150538000        2535715.6
+12:09:26.286 INFO  ProgressMeter -       chr14:95086818             59.5             150955000        2535524.7
+12:09:36.377 INFO  ProgressMeter -      chr14:103337174             59.7             151254000        2533390.3
+12:09:46.425 INFO  ProgressMeter -       chr15:32520074             59.9             151591000        2531933.6
+12:09:56.438 INFO  ProgressMeter -       chr15:41570629             60.0             151967000        2531157.8
+12:10:06.439 INFO  ProgressMeter -       chr15:48334451             60.2             152419000        2531657.7
+12:10:16.691 INFO  ProgressMeter -       chr15:62228960             60.4             152858000        2531764.1
+12:10:26.713 INFO  ProgressMeter -       chr15:66502617             60.5             153289000        2531898.1
+12:10:36.726 INFO  ProgressMeter -       chr15:72206774             60.7             153675000        2531296.3
+12:10:46.898 INFO  ProgressMeter -       chr15:75508995             60.9             153976000        2529192.2
+12:10:56.918 INFO  ProgressMeter -       chr15:82538908             61.0             154273000        2527137.8
+12:11:07.174 INFO  ProgressMeter -       chr15:90882932             61.2             154629000        2525896.7
+12:11:17.177 INFO  ProgressMeter -        chr16:1772213             61.4             155007000        2525194.5
+12:11:27.189 INFO  ProgressMeter -        chr16:3026586             61.6             155361000        2524099.9
+12:11:37.204 INFO  ProgressMeter -       chr16:21655254             61.7             155768000        2523868.0
+12:11:47.221 INFO  ProgressMeter -       chr16:30070165             61.9             156176000        2523652.1
+12:11:57.228 INFO  ProgressMeter -       chr16:50800055             62.1             156473000        2521655.3
+12:12:07.241 INFO  ProgressMeter -       chr16:67230497             62.2             156736000        2519118.8
+12:12:17.283 INFO  ProgressMeter -       chr16:72784304             62.4             157019000        2516896.8
+12:12:27.303 INFO  ProgressMeter -       chr16:88652463             62.6             157307000        2514781.5
+12:12:37.435 INFO  ProgressMeter -        chr17:2060345             62.7             157662000        2513670.8
+12:12:47.439 INFO  ProgressMeter -        chr17:5434878             62.9             157977000        2512015.3
+12:12:57.451 INFO  ProgressMeter -        chr17:8254023             63.1             158342000        2511156.9
+12:13:07.493 INFO  ProgressMeter -       chr17:21198734             63.2             158680000        2509854.7
+12:13:17.513 INFO  ProgressMeter -       chr17:30118129             63.4             159055000        2509158.3
+12:13:27.514 INFO  ProgressMeter -       chr17:38805412             63.6             159446000        2508729.8
+12:13:37.521 INFO  ProgressMeter -       chr17:41892356             63.7             159925000        2509680.5
+12:13:47.527 INFO  ProgressMeter -       chr17:43768758             63.9             160277000        2508639.2
+12:13:57.533 INFO  ProgressMeter -       chr17:47623408             64.1             160630000        2507619.5
+12:14:07.791 INFO  ProgressMeter -       chr17:50394978             64.2             160965000        2506159.7
+12:14:17.911 INFO  ProgressMeter -       chr17:61869944             64.4             161411000        2506521.5
+12:14:28.099 INFO  ProgressMeter -       chr17:67072047             64.6             161701000        2504421.2
+12:14:38.099 INFO  ProgressMeter -       chr17:76082146             64.7             162122000        2504476.7
+12:14:48.161 INFO  ProgressMeter -       chr17:81511912             64.9             162587000        2505170.1
+12:14:58.165 INFO  ProgressMeter -         chr18:662298             65.1             163034000        2505620.5
+12:15:08.170 INFO  ProgressMeter -       chr18:31678050             65.2             163430000        2505286.7
+12:15:18.171 INFO  ProgressMeter -       chr18:54860719             65.4             163794000        2504466.7
+12:15:28.171 INFO  ProgressMeter -        chr19:1438863             65.6             164254000        2505116.2
+12:15:38.244 INFO  ProgressMeter -        chr19:3983239             65.7             164711000        2505671.1
+12:15:49.431 INFO  ProgressMeter -        chr19:7629848             65.9             165048000        2503695.7
+12:15:59.440 INFO  ProgressMeter -       chr19:10154331             66.1             165364000        2502157.5
+12:16:09.457 INFO  ProgressMeter -       chr19:12074048             66.3             165793000        2502328.1
+12:16:19.465 INFO  ProgressMeter -       chr19:15247859             66.4             166229000        2502607.7
+12:16:29.917 INFO  ProgressMeter -       chr19:17861437             66.6             166525000        2500506.2
+12:16:39.918 INFO  ProgressMeter -       chr19:28614746             66.8             166890000        2499730.4
+12:16:49.941 INFO  ProgressMeter -       chr19:38382135             66.9             167260000        2499019.5
+12:17:00.031 INFO  ProgressMeter -       chr19:41264583             67.1             167648000        2498538.8
+12:17:11.188 INFO  ProgressMeter -       chr19:45287546             67.3             168004000        2496924.7
+12:17:21.199 INFO  ProgressMeter -       chr19:47752607             67.5             168309000        2495270.0
+12:17:31.215 INFO  ProgressMeter -       chr19:49487625             67.6             168648000        2494123.2
+12:17:41.353 INFO  ProgressMeter -       chr19:49497315             67.8             168893000        2491520.6
+12:17:51.368 INFO  ProgressMeter -       chr19:54121861             68.0             169244000        2490566.5
+12:18:01.644 INFO  ProgressMeter -       chr19:55387976             68.1             169511000        2488223.9
+12:18:11.646 INFO  ProgressMeter -        chr20:1442300             68.3             169983000        2489061.7
+12:18:21.670 INFO  ProgressMeter -       chr20:17950304             68.5             170323000        2487953.9
+12:18:32.419 INFO  ProgressMeter -       chr20:32446134             68.6             170668000        2486486.5
+12:18:42.503 INFO  ProgressMeter -       chr20:35669611             68.8             171073000        2486299.1
+12:18:52.519 INFO  ProgressMeter -       chr20:45944850             69.0             171461000        2485907.6
+12:19:02.767 INFO  ProgressMeter -       chr20:62322680             69.1             171822000        2484987.3
+12:19:12.799 INFO  ProgressMeter -       chr21:29062160             69.3             172192000        2484330.9
+12:19:22.801 INFO  ProgressMeter -       chr21:33550104             69.5             172511000        2482961.6
+12:19:32.803 INFO  ProgressMeter -       chr21:39342877             69.6             172909000        2482733.2
+12:19:42.807 INFO  ProgressMeter -       chr21:44769802             69.8             173283000        2482160.9
+12:19:53.083 INFO  ProgressMeter -       chr22:20116907             70.0             173638000        2481159.0
+12:20:03.092 INFO  ProgressMeter -       chr22:29555820             70.1             173997000        2480376.4
+12:20:13.099 INFO  ProgressMeter -       chr22:37231307             70.3             174372000        2479826.8
+12:20:23.528 INFO  ProgressMeter -       chr22:39317478             70.5             174720000        2478648.3
+12:20:33.551 INFO  ProgressMeter -       chr22:43169529             70.7             175109000        2478294.2
+12:20:43.558 INFO  ProgressMeter -        chrX:38687662             70.8             175530000        2478401.8
+12:20:53.566 INFO  ProgressMeter -        chrX:65740156             71.0             175943000        2478396.2
+12:21:03.584 INFO  ProgressMeter -       chrX:103377685             71.2             176379000        2478708.1
+12:21:13.586 INFO  ProgressMeter -       chrX:153779883             71.3             176828000        2479210.0
+12:21:23.780 INFO  ProgressMeter -               chrM:1             71.5             177230000        2478941.2
+12:21:34.515 INFO  ProgressMeter -            chrM:4877             71.7             178194000        2486203.0
+12:21:44.515 INFO  ProgressMeter -            chrM:7956             71.8             179217000        2494675.1
+12:21:54.664 INFO  ProgressMeter -           chrM:11808             72.0             180203000        2502508.4
+12:21:58.825 WARN  IntelInflater - Zero Bytes Written : 0
+12:21:58.826 INFO  SplitNCigarReads - 0 read(s) filtered by: AllowAllReadsReadFilter 
+
+12:21:58.826 INFO  ProgressMeter -    KI270744.1:159237             72.1             180624174        2505942.7
+12:21:58.826 INFO  ProgressMeter - Traversal complete. Processed 180624174 total reads in 72.1 minutes.
+12:24:24.107 INFO  SplitNCigarReads - Shutting down engine
+[5 September 2025, 12:24:24 BST] org.broadinstitute.hellbender.tools.walkers.rnaseq.SplitNCigarReads done. Elapsed time: 74.51 minutes.
+Runtime.totalMemory()=805306368
+Using GATK jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar defined in environment variable GATK_LOCAL_JAR
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar BaseRecalibrator -R /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/01__Reference_Genome/Gencode.v47.GRCh38.primary_assembly.U2AF1_masking.genome.fa -I 01_Variant_calling_pre_processing/H4.Aligned.sortedByCoord.uniq.RGAssigned.HardClipped.bam --known-sites /project/meadlab/shared/01__Resources/03__VarCalling/resources-broad-hg38-v0-1000G_phase1.snps.high_confidence.hg38.vcf -O 01_Variant_calling_pre_processing/H4.recal_data.table
+12:24:26.091 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/ceph-fast/package/u22/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+12:24:26.135 INFO  BaseRecalibrator - ------------------------------------------------------------
+12:24:26.138 INFO  BaseRecalibrator - The Genome Analysis Toolkit (GATK) v4.4.0.0
+12:24:26.138 INFO  BaseRecalibrator - For support and documentation go to https://software.broadinstitute.org/gatk/
+12:24:26.138 INFO  BaseRecalibrator - Executing as kgurashi@imm-gn2 on Linux v6.8.0-65-generic amd64
+12:24:26.138 INFO  BaseRecalibrator - Java runtime: Java HotSpot(TM) 64-Bit Server VM v21.0.2+13-LTS-58
+12:24:26.139 INFO  BaseRecalibrator - Start Date/Time: 5 September 2025, 12:24:26 BST
+12:24:26.139 INFO  BaseRecalibrator - ------------------------------------------------------------
+12:24:26.139 INFO  BaseRecalibrator - ------------------------------------------------------------
+12:24:26.140 INFO  BaseRecalibrator - HTSJDK Version: 3.0.5
+12:24:26.140 INFO  BaseRecalibrator - Picard Version: 3.0.0
+12:24:26.140 INFO  BaseRecalibrator - Built for Spark Version: 3.3.1
+12:24:26.140 INFO  BaseRecalibrator - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+12:24:26.140 INFO  BaseRecalibrator - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+12:24:26.140 INFO  BaseRecalibrator - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+12:24:26.140 INFO  BaseRecalibrator - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+12:24:26.141 INFO  BaseRecalibrator - Deflater: IntelDeflater
+12:24:26.141 INFO  BaseRecalibrator - Inflater: IntelInflater
+12:24:26.141 INFO  BaseRecalibrator - GCS max retries/reopens: 20
+12:24:26.141 INFO  BaseRecalibrator - Requester pays: disabled
+12:24:26.141 INFO  BaseRecalibrator - Initializing engine
+12:24:26.311 INFO  FeatureManager - Using codec VCFCodec to read file file:///project/meadlab/shared/01__Resources/03__VarCalling/resources-broad-hg38-v0-1000G_phase1.snps.high_confidence.hg38.vcf
+12:24:26.467 INFO  BaseRecalibrator - Done initializing engine
+12:24:26.472 INFO  BaseRecalibrationEngine - The covariates being used here: 
+12:24:26.473 INFO  BaseRecalibrationEngine - 	ReadGroupCovariate
+12:24:26.473 INFO  BaseRecalibrationEngine - 	QualityScoreCovariate
+12:24:26.473 INFO  BaseRecalibrationEngine - 	ContextCovariate
+12:24:26.473 INFO  BaseRecalibrationEngine - 	CycleCovariate
+12:24:26.480 INFO  ProgressMeter - Starting traversal
+12:24:26.481 INFO  ProgressMeter -        Current Locus  Elapsed Minutes       Reads Processed     Reads/Minute
+12:24:36.488 INFO  ProgressMeter -         chr1:8870490              0.2               1230000        7378524.3
+12:24:46.484 INFO  ProgressMeter -        chr1:23081358              0.3               2514000        7540868.9
+12:24:56.486 INFO  ProgressMeter -        chr1:29181646              0.5               3899000        7796960.4
+12:25:06.490 INFO  ProgressMeter -        chr1:39349478              0.7               5266000        7897223.1
+12:25:16.496 INFO  ProgressMeter -        chr1:44778019              0.8               6701000        8038949.1
+12:25:26.495 INFO  ProgressMeter -        chr1:65389365              1.0               8082000        8080114.6
+12:25:36.496 INFO  ProgressMeter -        chr1:93153580              1.2               9415000        8068271.1
+12:25:46.505 INFO  ProgressMeter -       chr1:145993412              1.3              10742000        8054083.8
+12:25:56.507 INFO  ProgressMeter -       chr1:155265860              1.5              12148000        8096327.7
+12:26:06.512 INFO  ProgressMeter -       chr1:164849113              1.7              13513000        8105287.4
+12:26:16.514 INFO  ProgressMeter -       chr1:202160844              1.8              14845000        8094844.3
+12:26:26.518 INFO  ProgressMeter -       chr1:230281003              2.0              16134000        8064513.4
+12:26:36.519 INFO  ProgressMeter -        chr2:10783835              2.2              17433000        8043648.8
+12:26:46.522 INFO  ProgressMeter -        chr2:42263230              2.3              18778000        8045358.1
+12:26:56.528 INFO  ProgressMeter -        chr2:68396186              2.5              20142000        8054330.0
+12:27:06.532 INFO  ProgressMeter -        chr2:97647996              2.7              21460000        8044985.9
+12:27:16.535 INFO  ProgressMeter -       chr2:135932791              2.8              22782000        8038199.9
+12:27:26.535 INFO  ProgressMeter -       chr2:181928267              3.0              24118000        8036922.3
+12:27:36.536 INFO  ProgressMeter -       chr2:216194960              3.2              25414000        8023151.2
+12:27:46.540 INFO  ProgressMeter -       chr2:231712804              3.3              26901000        8067920.0
+12:27:56.542 INFO  ProgressMeter -        chr3:16493737              3.5              28186000        8050804.3
+12:28:06.543 INFO  ProgressMeter -        chr3:47512681              3.7              29540000        8054093.8
+12:28:16.549 INFO  ProgressMeter -        chr3:53242125              3.8              30904000        8059565.3
+12:28:26.553 INFO  ProgressMeter -       chr3:127781789              4.0              32080000        8017594.7
+12:28:36.553 INFO  ProgressMeter -       chr3:152447620              4.2              33300000        7989699.0
+12:28:46.559 INFO  ProgressMeter -       chr3:186789222              4.3              34645000        7992602.2
+12:28:56.561 INFO  ProgressMeter -        chr4:17817939              4.5              35763000        7944979.3
+12:29:06.567 INFO  ProgressMeter -        chr4:82373825              4.7              37056000        7938133.3
+12:29:16.570 INFO  ProgressMeter -       chr4:153636800              4.8              38314000        7924602.4
+12:29:26.575 INFO  ProgressMeter -        chr5:37289233              5.0              39595000        7916519.5
+12:29:36.581 INFO  ProgressMeter -        chr5:96762255              5.2              40906000        7914762.7
+12:29:46.587 INFO  ProgressMeter -       chr5:139307575              5.3              42194000        7908755.2
+12:29:56.596 INFO  ProgressMeter -       chr5:154815857              5.5              43505000        7907244.4
+12:30:06.598 INFO  ProgressMeter -       chr5:179621387              5.7              44960000        7931388.3
+12:30:16.600 INFO  ProgressMeter -        chr6:29943268              5.8              46171000        7912338.4
+12:30:26.603 INFO  ProgressMeter -        chr6:31954094              6.0              47411000        7899178.3
+12:30:36.610 INFO  ProgressMeter -        chr6:36714745              6.2              48874000        7922772.7
+12:30:46.610 INFO  ProgressMeter -        chr6:53002330              6.3              50212000        7925520.0
+12:30:56.614 INFO  ProgressMeter -        chr6:73519883              6.5              51586000        7933602.1
+12:31:06.618 INFO  ProgressMeter -       chr6:124962880              6.7              52916000        7934702.2
+12:31:16.622 INFO  ProgressMeter -         chr7:1470465              6.8              54152000        7921977.9
+12:31:26.624 INFO  ProgressMeter -        chr7:26197724              7.0              55369000        7907164.9
+12:31:36.630 INFO  ProgressMeter -        chr7:76329879              7.2              56683000        7906534.5
+12:31:46.641 INFO  ProgressMeter -       chr7:129630078              7.3              57839000        7884287.3
+12:31:56.649 INFO  ProgressMeter -        chr8:23572057              7.5              59071000        7873211.5
+12:32:06.649 INFO  ProgressMeter -        chr8:56074381              7.7              60356000        7869664.7
+12:32:16.648 INFO  ProgressMeter -        chr8:98045508              7.8              61752000        7880434.0
+12:32:26.653 INFO  ProgressMeter -       chr8:123336508              8.0              63157000        7891797.1
+12:32:36.654 INFO  ProgressMeter -       chr8:144842699              8.2              64504000        7895661.3
+12:32:46.666 INFO  ProgressMeter -        chr9:20343273              8.3              65850000        7899077.3
+12:32:56.669 INFO  ProgressMeter -        chr9:99149945              8.5              67159000        7898162.8
+12:33:06.675 INFO  ProgressMeter -       chr9:131496266              8.7              68474000        7897899.6
+12:33:16.682 INFO  ProgressMeter -       chr10:14908325              8.8              69797000        7898551.7
+12:33:26.685 INFO  ProgressMeter -       chr10:70213589              9.0              71074000        7894143.5
+12:33:36.686 INFO  ProgressMeter -      chr10:102161646              9.2              72369000        7891858.5
+12:33:46.689 INFO  ProgressMeter -        chr11:4082882              9.3              73670000        7890297.7
+12:33:56.693 INFO  ProgressMeter -       chr11:44303345              9.5              75063000        7898430.8
+12:34:06.694 INFO  ProgressMeter -       chr11:63954882              9.7              76478000        7908612.9
+12:34:16.700 INFO  ProgressMeter -       chr11:67489401              9.8              77822000        7911165.2
+12:34:26.704 INFO  ProgressMeter -       chr11:93733350             10.0              79063000        7903375.8
+12:34:36.707 INFO  ProgressMeter -      chr11:123058632             10.2              80362000        7901531.6
+12:34:46.713 INFO  ProgressMeter -        chr12:4559101             10.3              81664000        7900011.6
+12:34:56.729 INFO  ProgressMeter -       chr12:11893621             10.5              83147000        7915645.9
+12:35:06.734 INFO  ProgressMeter -       chr12:47789523             10.7              84402000        7909573.1
+12:35:16.738 INFO  ProgressMeter -       chr12:53462493             10.8              85715000        7909038.9
+12:35:26.746 INFO  ProgressMeter -       chr12:56640058             11.0              87237000        7927453.4
+12:35:36.746 INFO  ProgressMeter -       chr12:93398768             11.2              88679000        7938263.2
+12:35:46.747 INFO  ProgressMeter -      chr12:112408118             11.3              89984000        7936660.1
+12:35:56.752 INFO  ProgressMeter -      chr12:123415702             11.5              91384000        7943326.5
+12:36:06.751 INFO  ProgressMeter -       chr13:32694223             11.7              92720000        7944364.3
+12:36:16.754 INFO  ProgressMeter -       chr13:98009961             11.8              94025000        7942731.8
+12:36:26.754 INFO  ProgressMeter -       chr14:39181439             12.0              95371000        7944582.0
+12:36:36.759 INFO  ProgressMeter -       chr14:92134011             12.2              96639000        7939907.8
+12:36:46.767 INFO  ProgressMeter -       chr15:40062351             12.3              97916000        7936068.0
+12:36:56.772 INFO  ProgressMeter -       chr15:52122150             12.5              99247000        7936680.6
+12:37:06.776 INFO  ProgressMeter -       chr15:68784400             12.7             100621000        7940680.9
+12:37:16.781 INFO  ProgressMeter -       chr15:82539981             12.8             102014000        7946057.3
+12:37:26.784 INFO  ProgressMeter -        chr16:1963517             13.0             103299000        7942991.4
+12:37:36.789 INFO  ProgressMeter -       chr16:28843053             13.2             104597000        7940980.0
+12:37:46.789 INFO  ProgressMeter -       chr16:67881727             13.3             105956000        7943641.7
+12:37:56.791 INFO  ProgressMeter -        chr17:1875661             13.5             107246000        7941109.0
+12:38:06.795 INFO  ProgressMeter -       chr17:12992556             13.7             108566000        7940812.9
+12:38:16.798 INFO  ProgressMeter -       chr17:35844660             13.8             109898000        7941400.7
+12:38:26.804 INFO  ProgressMeter -       chr17:42346587             14.0             111242000        7942802.9
+12:38:36.808 INFO  ProgressMeter -       chr17:50139429             14.2             112580000        7943776.9
+12:38:46.809 INFO  ProgressMeter -       chr17:68043838             14.3             113909000        7944118.9
+12:38:56.808 INFO  ProgressMeter -       chr17:81512232             14.5             115219000        7943152.4
+12:39:06.814 INFO  ProgressMeter -       chr18:25226376             14.7             116417000        7934520.2
+12:39:16.815 INFO  ProgressMeter -        chr19:1428842             14.8             117739000        7934483.0
+12:39:26.822 INFO  ProgressMeter -        chr19:7912594             15.0             119156000        7940724.7
+12:39:36.828 INFO  ProgressMeter -       chr19:12675612             15.2             120437000        7937874.2
+12:39:46.829 INFO  ProgressMeter -       chr19:18541679             15.3             121824000        7942039.3
+12:39:56.837 INFO  ProgressMeter -       chr19:39433522             15.5             123172000        7943548.4
+12:40:06.836 INFO  ProgressMeter -       chr19:47197253             15.7             124527000        7945531.2
+12:40:16.847 INFO  ProgressMeter -       chr19:49922728             15.8             126097000        7960962.4
+12:40:26.848 INFO  ProgressMeter -         chr20:482677             16.0             127471000        7963901.3
+12:40:36.848 INFO  ProgressMeter -       chr20:33396761             16.2             128767000        7961956.7
+12:40:46.856 INFO  ProgressMeter -       chr20:50583433             16.3             130131000        7964156.6
+12:40:56.856 INFO  ProgressMeter -       chr21:32607705             16.5             131454000        7963892.5
+12:41:06.862 INFO  ProgressMeter -       chr21:44127932             16.7             132783000        7963945.7
+12:41:16.864 INFO  ProgressMeter -       chr22:30932603             16.8             134068000        7961416.6
+12:41:26.867 INFO  ProgressMeter -       chr22:40826601             17.0             135355000        7959046.9
+12:41:36.867 INFO  ProgressMeter -        chrX:48792036             17.2             136664000        7958027.4
+12:41:46.872 INFO  ProgressMeter -       chrX:119470427             17.3             137945000        7955374.5
+12:41:56.881 INFO  ProgressMeter -            chrM:1282             17.5             139284000        7956062.4
+12:42:06.889 INFO  ProgressMeter -            chrM:6044             17.7             140327000        7939981.6
+12:42:16.897 INFO  ProgressMeter -            chrM:8646             17.8             141365000        7923928.6
+12:42:26.903 INFO  ProgressMeter -           chrM:14763             18.0             142375000        7906640.1
+12:42:29.025 WARN  IntelInflater - Zero Bytes Written : 0
+12:42:29.031 INFO  BaseRecalibrator - 0 read(s) filtered by: MappingQualityNotZeroReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+0 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+0 total reads filtered out of 142558926 reads processed
+12:42:29.031 INFO  ProgressMeter -     KI270744.1:17733             18.0             142558926        7901284.5
+12:42:29.031 INFO  ProgressMeter - Traversal complete. Processed 142558926 total reads in 18.0 minutes.
+12:42:29.064 INFO  BaseRecalibrator - Calculating quantized quality scores...
+12:42:29.070 INFO  BaseRecalibrator - Writing recalibration report...
+12:42:29.254 INFO  BaseRecalibrator - ...done!
+12:42:29.256 INFO  BaseRecalibrator - BaseRecalibrator was able to recalibrate 142558926 reads
+12:42:29.256 INFO  BaseRecalibrator - Shutting down engine
+[5 September 2025, 12:42:29 BST] org.broadinstitute.hellbender.tools.walkers.bqsr.BaseRecalibrator done. Elapsed time: 18.06 minutes.
+Runtime.totalMemory()=1191182336
+Using GATK jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar defined in environment variable GATK_LOCAL_JAR
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar ApplyBQSR -R /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/01__Reference_Genome/Gencode.v47.GRCh38.primary_assembly.U2AF1_masking.genome.fa -I 01_Variant_calling_pre_processing/H4.Aligned.sortedByCoord.uniq.RGAssigned.HardClipped.bam --bqsr-recal-file 01_Variant_calling_pre_processing/H4.recal_data.table -O 01_Variant_calling_pre_processing/H4.Aligned.sortedByCoord.uniq.RGAssigned.BaseScoreRecab.HardClipped.bam
+12:42:31.800 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/ceph-fast/package/u22/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+12:42:31.839 INFO  ApplyBQSR - ------------------------------------------------------------
+12:42:31.842 INFO  ApplyBQSR - The Genome Analysis Toolkit (GATK) v4.4.0.0
+12:42:31.842 INFO  ApplyBQSR - For support and documentation go to https://software.broadinstitute.org/gatk/
+12:42:31.843 INFO  ApplyBQSR - Executing as kgurashi@imm-gn2 on Linux v6.8.0-65-generic amd64
+12:42:31.843 INFO  ApplyBQSR - Java runtime: Java HotSpot(TM) 64-Bit Server VM v21.0.2+13-LTS-58
+12:42:31.843 INFO  ApplyBQSR - Start Date/Time: 5 September 2025, 12:42:31 BST
+12:42:31.843 INFO  ApplyBQSR - ------------------------------------------------------------
+12:42:31.843 INFO  ApplyBQSR - ------------------------------------------------------------
+12:42:31.844 INFO  ApplyBQSR - HTSJDK Version: 3.0.5
+12:42:31.844 INFO  ApplyBQSR - Picard Version: 3.0.0
+12:42:31.844 INFO  ApplyBQSR - Built for Spark Version: 3.3.1
+12:42:31.844 INFO  ApplyBQSR - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+12:42:31.844 INFO  ApplyBQSR - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+12:42:31.844 INFO  ApplyBQSR - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+12:42:31.845 INFO  ApplyBQSR - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+12:42:31.845 INFO  ApplyBQSR - Deflater: IntelDeflater
+12:42:31.845 INFO  ApplyBQSR - Inflater: IntelInflater
+12:42:31.845 INFO  ApplyBQSR - GCS max retries/reopens: 20
+12:42:31.845 INFO  ApplyBQSR - Requester pays: disabled
+12:42:31.845 INFO  ApplyBQSR - Initializing engine
+12:42:32.114 INFO  ApplyBQSR - Done initializing engine
+12:42:32.139 INFO  ProgressMeter - Starting traversal
+12:42:32.140 INFO  ProgressMeter -        Current Locus  Elapsed Minutes       Reads Processed     Reads/Minute
+12:42:42.148 INFO  ProgressMeter -         chr1:8864022              0.2               1027000        6158305.0
+12:42:52.151 INFO  ProgressMeter -        chr1:20652222              0.3               2165000        6491429.7
+12:43:02.154 INFO  ProgressMeter -        chr1:26474085              0.5               3332000        6660891.6
+12:43:12.157 INFO  ProgressMeter -        chr1:32791162              0.7               4507000        6757796.9
+12:43:22.157 INFO  ProgressMeter -        chr1:42667431              0.8               5689000        6824479.7
+12:43:32.163 INFO  ProgressMeter -        chr1:45515783              1.0               6874000        6871366.0
+12:43:42.165 INFO  ProgressMeter -        chr1:65226206              1.2               8047000        6894966.1
+12:43:52.166 INFO  ProgressMeter -        chr1:92834796              1.3               9231000        6921000.7
+12:44:02.174 INFO  ProgressMeter -       chr1:115641609              1.5              10415000        6940711.3
+12:44:12.175 INFO  ProgressMeter -       chr1:153976744              1.7              11598000        6956365.3
+12:44:22.178 INFO  ProgressMeter -       chr1:156767559              1.8              12701000        6925425.8
+12:44:32.182 INFO  ProgressMeter -       chr1:173865229              2.0              13889000        6942070.3
+12:44:42.184 INFO  ProgressMeter -       chr1:205717035              2.2              15072000        6954007.5
+12:44:52.191 INFO  ProgressMeter -       chr1:234607711              2.3              16253000        6963034.9
+12:45:02.199 INFO  ProgressMeter -         chr2:9630174              2.5              17277000        6908082.8
+12:45:12.202 INFO  ProgressMeter -        chr2:27688374              2.7              18255000        6843016.1
+12:45:22.210 INFO  ProgressMeter -        chr2:55232236              2.8              19235000        6786069.2
+12:45:32.217 INFO  ProgressMeter -        chr2:69794258              3.0              20226000        6739117.2
+12:45:42.227 INFO  ProgressMeter -        chr2:88735993              3.2              21194000        6689778.9
+12:45:52.228 INFO  ProgressMeter -       chr2:112738885              3.3              22155000        6643576.8
+12:46:02.235 INFO  ProgressMeter -       chr2:161316475              3.5              23093000        6595047.9
+12:46:12.239 INFO  ProgressMeter -       chr2:181534816              3.7              24054000        6557231.1
+12:46:22.244 INFO  ProgressMeter -       chr2:202282444              3.8              25024000        6525049.5
+12:46:32.246 INFO  ProgressMeter -       chr2:219283419              4.0              25986000        6493632.0
+12:46:42.252 INFO  ProgressMeter -       chr2:231712924              4.2              26963000        6468248.1
+12:46:52.251 INFO  ProgressMeter -        chr3:13571423              4.3              28006000        6460165.1
+12:47:02.261 INFO  ProgressMeter -        chr3:39411649              4.5              28963000        6433362.9
+12:47:12.262 INFO  ProgressMeter -        chr3:49676132              4.7              30144000        6456638.4
+12:47:22.267 INFO  ProgressMeter -        chr3:69180929              4.8              31097000        6431067.9
+12:47:32.276 INFO  ProgressMeter -       chr3:127621931              5.0              32072000        6411514.8
+12:47:42.282 INFO  ProgressMeter -       chr3:146073287              5.2              33043000        6392491.2
+12:47:52.286 INFO  ProgressMeter -       chr3:182918147              5.3              34018000        6375466.2
+12:48:02.287 INFO  ProgressMeter -       chr3:196933843              5.5              34990000        6358985.5
+12:48:12.295 INFO  ProgressMeter -        chr4:39458394              5.7              36037000        6356572.7
+12:48:22.302 INFO  ProgressMeter -        chr4:86716530              5.8              37201000        6374382.1
+12:48:32.309 INFO  ProgressMeter -       chr4:158713119              6.0              38381000        6393831.8
+12:48:42.315 INFO  ProgressMeter -        chr5:34923193              6.2              39533000        6407726.1
+12:48:52.316 INFO  ProgressMeter -        chr5:82277693              6.3              40698000        6423025.1
+12:49:02.320 INFO  ProgressMeter -       chr5:138348304              6.5              41890000        6441642.3
+12:49:12.324 INFO  ProgressMeter -       chr5:150445665              6.7              43081000        6459178.8
+12:49:22.330 INFO  ProgressMeter -       chr5:171405302              6.8              44267000        6475096.9
+12:49:32.334 INFO  ProgressMeter -       chr5:181242174              7.0              45437000        6488003.2
+12:49:42.334 INFO  ProgressMeter -        chr6:30723383              7.2              46508000        6486561.9
+12:49:52.340 INFO  ProgressMeter -        chr6:32852109              7.3              47601000        6488096.3
+12:50:02.343 INFO  ProgressMeter -        chr6:36497851              7.5              48797000        6503332.9
+12:50:12.351 INFO  ProgressMeter -        chr6:44253275              7.7              49917000        6507942.0
+12:50:22.355 INFO  ProgressMeter -        chr6:73518354              7.8              50876000        6491838.8
+12:50:32.355 INFO  ProgressMeter -        chr6:78970137              8.0              51865000        6480222.4
+12:50:42.362 INFO  ProgressMeter -       chr6:132814732              8.2              53052000        6493221.4
+12:50:52.370 INFO  ProgressMeter -         chr7:2379134              8.3              54245000        6506407.1
+12:51:02.371 INFO  ProgressMeter -        chr7:27096417              8.5              55437000        6519047.3
+12:51:12.374 INFO  ProgressMeter -        chr7:76063515              8.7              56629000        6531176.4
+12:51:22.378 INFO  ProgressMeter -       chr7:128770409              8.8              57781000        6538309.2
+12:51:32.384 INFO  ProgressMeter -        chr8:22420766              9.0              58932000        6545042.6
+12:51:42.390 INFO  ProgressMeter -        chr8:53979025              9.2              60058000        6548805.1
+12:51:52.391 INFO  ProgressMeter -        chr8:85378046              9.3              61194000        6553562.6
+12:52:02.391 INFO  ProgressMeter -       chr8:100721391              9.5              62346000        6559848.2
+12:52:12.394 INFO  ProgressMeter -       chr8:129840910              9.7              63531000        6569295.5
+12:52:22.399 INFO  ProgressMeter -         chr9:3524240              9.8              64660000        6572707.9
+12:52:32.407 INFO  ProgressMeter -        chr9:19380190             10.0              65841000        6581171.4
+12:52:42.411 INFO  ProgressMeter -        chr9:96895118             10.2              67032000        6590383.6
+12:52:52.414 INFO  ProgressMeter -       chr9:128692662             10.3              68221000        6599115.9
+12:53:02.421 INFO  ProgressMeter -        chr10:5456588             10.5              69362000        6602959.6
+12:53:12.421 INFO  ProgressMeter -       chr10:28619537             10.7              70408000        6597853.1
+12:53:22.427 INFO  ProgressMeter -       chr10:79364018             10.8              71558000        6602438.6
+12:53:32.433 INFO  ProgressMeter -      chr10:117280500             11.0              72736000        6609439.5
+12:53:42.437 INFO  ProgressMeter -        chr11:8684006             11.2              73924000        6617136.3
+12:53:52.438 INFO  ProgressMeter -       chr11:46084294             11.3              75099000        6623489.4
+12:54:02.442 INFO  ProgressMeter -       chr11:62720023             11.5              76278000        6629977.4
+12:54:12.443 INFO  ProgressMeter -       chr11:65966076             11.7              77463000        6636812.9
+12:54:22.445 INFO  ProgressMeter -       chr11:75404672             11.8              78649000        6643549.8
+12:54:32.452 INFO  ProgressMeter -      chr11:119017424             12.0              79831000        6649701.8
+12:54:42.460 INFO  ProgressMeter -      chr11:126266248             12.2              80955000        6650929.3
+12:54:52.459 INFO  ProgressMeter -        chr12:6537101             12.3              82090000        6653077.9
+12:55:02.463 INFO  ProgressMeter -       chr12:14799635             12.5              83222000        6654894.0
+12:55:12.467 INFO  ProgressMeter -       chr12:47792221             12.7              84405000        6660686.8
+12:55:22.471 INFO  ProgressMeter -       chr12:53291690             12.8              85491000        6658774.0
+12:55:32.478 INFO  ProgressMeter -       chr12:56002543             13.0              86640000        6661728.6
+12:55:42.482 INFO  ProgressMeter -       chr12:57751239             13.2              87823000        6667215.0
+12:55:52.487 INFO  ProgressMeter -       chr12:98601171             13.3              88980000        6670606.6
+12:56:02.488 INFO  ProgressMeter -      chr12:112507904             13.5              90107000        6671726.2
+12:56:12.493 INFO  ProgressMeter -      chr12:122981866             13.7              91288000        6676735.5
+12:56:22.500 INFO  ProgressMeter -       chr13:27623116             13.8              92469000        6681608.0
+12:56:32.508 INFO  ProgressMeter -       chr13:59666447             14.0              93638000        6685499.7
+12:56:42.516 INFO  ProgressMeter -       chr14:22588963             14.2              94806000        6689229.2
+12:56:52.518 INFO  ProgressMeter -       chr14:67376439             14.3              95979000        6693267.4
+12:57:02.524 INFO  ProgressMeter -      chr14:103338815             14.5              97165000        6698078.1
+12:57:12.524 INFO  ProgressMeter -       chr15:42729229             14.7              98349000        6702688.8
+12:57:22.526 INFO  ProgressMeter -       chr15:59123548             14.8              99535000        6707315.7
+12:57:32.532 INFO  ProgressMeter -       chr15:69452862             15.0             100722000        6711876.6
+12:57:42.534 INFO  ProgressMeter -       chr15:82151501             15.2             101897000        6715583.3
+12:57:52.540 INFO  ProgressMeter -        chr16:1630514             15.3             103076000        6719426.3
+12:58:02.541 INFO  ProgressMeter -       chr16:19700810             15.5             104260000        6723552.5
+12:58:12.543 INFO  ProgressMeter -       chr16:53326784             15.7             105432000        6726818.2
+12:58:22.549 INFO  ProgressMeter -       chr16:85806738             15.8             106607000        6730176.2
+12:58:32.552 INFO  ProgressMeter -        chr17:5434873             16.0             107762000        6732242.8
+12:58:42.554 INFO  ProgressMeter -       chr17:18923914             16.2             108879000        6731910.3
+12:58:52.561 INFO  ProgressMeter -       chr17:38403313             16.3             110063000        6735657.4
+12:59:02.567 INFO  ProgressMeter -       chr17:42295654             16.5             111156000        6733822.9
+12:59:12.573 INFO  ProgressMeter -       chr17:48071158             16.7             112338000        6737362.7
+12:59:22.580 INFO  ProgressMeter -       chr17:63826572             16.8             113525000        6741122.7
+12:59:32.587 INFO  ProgressMeter -       chr17:78177362             17.0             114708000        6744573.7
+12:59:42.594 INFO  ProgressMeter -         chr18:670752             17.2             115885000        6747608.3
+12:59:52.594 INFO  ProgressMeter -       chr18:54154671             17.3             117055000        6750226.3
+13:00:02.600 INFO  ProgressMeter -        chr19:3976719             17.5             118233000        6753212.9
+13:00:12.608 INFO  ProgressMeter -        chr19:9560398             17.7             119422000        6756752.7
+13:00:22.613 INFO  ProgressMeter -       chr19:12939547             17.8             120609000        6760133.1
+13:00:32.616 INFO  ProgressMeter -       chr19:17943261             18.0             121693000        6757743.8
+13:00:42.621 INFO  ProgressMeter -       chr19:35658594             18.2             122587000        6744931.8
+13:00:52.631 INFO  ProgressMeter -       chr19:41302665             18.3             123574000        6737398.8
+13:01:02.639 INFO  ProgressMeter -       chr19:47203671             18.5             124529000        6728272.6
+13:01:12.641 INFO  ProgressMeter -       chr19:49490848             18.7             125477000        6718976.6
+13:01:22.642 INFO  ProgressMeter -       chr19:54201487             18.8             126442000        6710753.3
+13:01:32.645 INFO  ProgressMeter -       chr19:58558273             19.0             127422000        6703451.5
+13:01:42.651 INFO  ProgressMeter -       chr20:31606131             19.2             128398000        6696050.7
+13:01:52.653 INFO  ProgressMeter -       chr20:35729312             19.3             129391000        6689679.5
+13:02:02.660 INFO  ProgressMeter -       chr20:59946104             19.5             130379000        6683138.0
+13:02:12.661 INFO  ProgressMeter -       chr21:31667258             19.7             131344000        6675561.0
+13:02:22.670 INFO  ProgressMeter -       chr21:39348545             19.8             132322000        6668727.4
+13:02:32.670 INFO  ProgressMeter -       chr22:19122212             20.0             133298000        6661957.6
+13:02:42.673 INFO  ProgressMeter -       chr22:36301534             20.2             134375000        6660289.3
+13:02:52.673 INFO  ProgressMeter -       chr22:41637698             20.3             135540000        6662990.7
+13:03:02.673 INFO  ProgressMeter -        chrX:48895081             20.5             136696000        6665209.3
+13:03:12.679 INFO  ProgressMeter -       chrX:114909619             20.7             137878000        6668617.4
+13:03:22.681 INFO  ProgressMeter -        chrY:12918043             20.8             139059000        6671944.4
+13:03:32.681 INFO  ProgressMeter -            chrM:5930             21.0             140265000        6676419.1
+13:03:42.681 INFO  ProgressMeter -            chrM:8920             21.2             141466000        6680587.2
+13:03:51.937 WARN  IntelInflater - Zero Bytes Written : 0
+13:03:51.941 INFO  ApplyBQSR - 0 read(s) filtered by: WellformedReadFilter 
+
+13:03:51.941 INFO  ProgressMeter -     KI270744.1:17733             21.3             142558926        6683488.7
+13:03:51.941 INFO  ProgressMeter - Traversal complete. Processed 142558926 total reads in 21.3 minutes.
+13:03:51.990 INFO  ApplyBQSR - Shutting down engine
+[5 September 2025, 13:03:52 BST] org.broadinstitute.hellbender.tools.walkers.bqsr.ApplyBQSR done. Elapsed time: 21.35 minutes.
+Runtime.totalMemory()=1191182336

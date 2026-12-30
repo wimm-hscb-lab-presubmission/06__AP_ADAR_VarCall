@@ -1,0 +1,35 @@
+Using GATK jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar defined in environment variable GATK_LOCAL_JAR
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /package/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar VariantFiltration -R /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/01__Reference_Genome/Gencode.v47.GRCh38.primary_assembly.U2AF1_masking.genome.fa -V /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/H6.g.vcf.gz --cluster-window-size 35 --cluster-size 3 --filter-name FS --filter-expression FS > 30.0 --filter-name QD --filter-expression QD < 2.0 -O /project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/H6.g.filtered.vcf.gz
+21:53:13.103 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/ceph-fast/package/u22/gatk/4.4.0.0/gatk-package-4.4.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+21:53:13.173 INFO  VariantFiltration - ------------------------------------------------------------
+21:53:13.177 INFO  VariantFiltration - The Genome Analysis Toolkit (GATK) v4.4.0.0
+21:53:13.177 INFO  VariantFiltration - For support and documentation go to https://software.broadinstitute.org/gatk/
+21:53:13.177 INFO  VariantFiltration - Executing as kgurashi@imm-wn7 on Linux v6.8.0-64-generic amd64
+21:53:13.177 INFO  VariantFiltration - Java runtime: Java HotSpot(TM) 64-Bit Server VM v21.0.2+13-LTS-58
+21:53:13.178 INFO  VariantFiltration - Start Date/Time: 7 September 2025, 21:53:13 BST
+21:53:13.178 INFO  VariantFiltration - ------------------------------------------------------------
+21:53:13.178 INFO  VariantFiltration - ------------------------------------------------------------
+21:53:13.179 INFO  VariantFiltration - HTSJDK Version: 3.0.5
+21:53:13.179 INFO  VariantFiltration - Picard Version: 3.0.0
+21:53:13.179 INFO  VariantFiltration - Built for Spark Version: 3.3.1
+21:53:13.180 INFO  VariantFiltration - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+21:53:13.180 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+21:53:13.180 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+21:53:13.180 INFO  VariantFiltration - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+21:53:13.180 INFO  VariantFiltration - Deflater: IntelDeflater
+21:53:13.181 INFO  VariantFiltration - Inflater: IntelInflater
+21:53:13.181 INFO  VariantFiltration - GCS max retries/reopens: 20
+21:53:13.181 INFO  VariantFiltration - Requester pays: disabled
+21:53:13.181 INFO  VariantFiltration - Initializing engine
+21:53:13.508 INFO  FeatureManager - Using codec VCFCodec to read file file:///project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/H6.g.vcf.gz
+21:53:13.668 INFO  VariantFiltration - Done initializing engine
+21:53:13.725 INFO  ProgressMeter - Starting traversal
+21:53:13.726 INFO  ProgressMeter -        Current Locus  Elapsed Minutes    Variants Processed  Variants/Minute
+21:53:23.747 INFO  ProgressMeter -       chr13:72741624              0.2                215000        1287939.3
+21:53:28.336 WARN  IntelInflater - Zero Bytes Written : 0
+21:53:28.401 INFO  ProgressMeter -     GL000219.1:82795              0.2                330667        1351960.5
+21:53:28.401 INFO  ProgressMeter - Traversal complete. Processed 330667 total variants in 0.2 minutes.
+21:53:28.435 INFO  VariantFiltration - Shutting down engine
+[7 September 2025, 21:53:28 BST] org.broadinstitute.hellbender.tools.walkers.filters.VariantFiltration done. Elapsed time: 0.26 minutes.
+Runtime.totalMemory()=3137339392

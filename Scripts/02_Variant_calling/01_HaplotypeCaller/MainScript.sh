@@ -49,14 +49,11 @@ module load gatk/4.4.0.0
 
 # Haplotypecaller
 gatk HaplotypeCaller -R /project/meadlab/shared/01__Resources/02__Genomes/01__Human/01__hg38/01__GENCODE/v47/01__Reference_Genome/Gencode.v47.GRCh38.primary_assembly.U2AF1_masking.genome.fa \
-             -I "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/01_Variant_calling_pre_processing/${sample}.Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam" \
+             -I "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/01_Variant_calling_pre_processing/${sample}.Aligned.sortedByCoord.uniq.RGAssigned.BaseScoreRecab.HardClipped.bam" \
              -O "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Variant_calling/${sample}.g.vcf.gz" \
-             -ERC GVCF \
-             --max-reads-per-alignment-start 0 \
-             --disable-read-filter NotDuplicateReadFilter \
-             -G StandardAnnotation \
-             -G AS_StandardAnnotation \
-             -G StandardHCAnnotation
+             --native-pair-hmm-threads 10 \
+             --standard-min-confidence-threshold-for-calling 20.0 \
+             --dont-use-soft-clipped-bases 
              
 EOF
 }
@@ -73,18 +70,18 @@ mkdir -p "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Results/02_Va
 
 # Loop over folders
 # Iterate over fastq files in the folder
-for post_alignment_file in "$Run_post_alignment_folder"/*.Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam; do
+for post_alignment_file in "$Run_post_alignment_folder"/*.Aligned.sortedByCoord.uniq.RGAssigned.BaseScoreRecab.HardClipped.bam; do
     # Extract sample name from the fastq file
-    sample_name=$(basename "$post_alignment_file" .Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam)
+    sample_name=$(basename "$post_alignment_file" .Aligned.sortedByCoord.uniq.RGAssigned.BaseScoreRecab.HardClipped.bam)
         
     # Generate and run TrimGalore script
     generate_var_call_script "$sample_name" "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Scripts/02_Variant_calling/01_HaplotypeCaller/SubScripts/Variant_calling_${sample_name}.sh"
 done
 
 # Iterate over fastq files in the folder
-for post_alignment_file in "$Run_post_alignment_folder"/*.Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam; do
+for post_alignment_file in "$Run_post_alignment_folder"/*.Aligned.sortedByCoord.uniq.RGAssigned.BaseScoreRecab.HardClipped.bam; do
     # Extract sample name from the fastq file
-    sample_name=$(basename "$post_alignment_file" .Aligned.sortedByCoord.RGAssigned.DupMarked.BaseScoreRecab.HardClipped.bam)
+    sample_name=$(basename "$post_alignment_file" .Aligned.sortedByCoord.uniq.RGAssigned.BaseScoreRecab.HardClipped.bam)
 
     cd "/project/meadlab/shared/02__Projects/06__AP_ADAR_VarCall/Scripts/02_Variant_calling/01_HaplotypeCaller/SubScripts"
 
